@@ -1,24 +1,11 @@
 ---
-import { createClient } from '../prismicio';
+import type { Solution } from '../lib/solutions';
 
-const client = createClient();
-
-// Pas de .catch() silencieux : si Prismic ne répond pas, le build échoue et
-// Vercel garde la version actuellement en ligne au lieu de publier un site vide.
-let solutionDocs;
-try {
-  solutionDocs = await client.getAllByType('solution');
-} catch (error) {
-  throw new Error(`Impossible de récupérer les solutions depuis Prismic : ${error instanceof Error ? error.message : error}`);
+interface Props {
+  solutions: Solution[];
 }
 
-const solutions = solutionDocs.map((doc) => ({
-  name: doc.data.company_name as string,
-  category: ((doc.data.category as string) || '').trim(),
-  description: doc.data.description as string,
-  logo: (doc.data.logo as { url?: string })?.url || null,
-  url: (doc.data.website_url as string) || null,
-}));
+const { solutions } = Astro.props;
 
 // Catégories présentes, avec leur nombre de solutions, par ordre alphabétique.
 const categoryCounts = new Map<string, number>();

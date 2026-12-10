@@ -5,13 +5,23 @@ import Hero from '../components/Hero.astro';
 import Solutions from '../components/Solutions.astro';
 import Faq from '../components/Faq.astro';
 import Footer from '../components/Footer.astro';
+import { getSolutions } from '../lib/solutions';
+
+const solutions = await getSolutions();
+const count = solutions.length;
+const year = new Date().getFullYear();
+
+// Le nombre d'outils et l'année se mettent à jour à chaque déploiement
+// (Prismic redéploie le site à chaque publication).
+const title = `IA médicale : ${count} outils d'IA pour médecins en France (${year})`;
+const description = `Comparez ${count} solutions d'IA pour médecins en France : comptes rendus, aide à la prescription, radiologie, télésurveillance. Liste à jour en ${year}.`;
 ---
 
-<Layout title="IA-Médecin — Technologies IA pour les médecins">
+<Layout title={title} description={description}>
   <Navbar />
   <main>
     <Hero />
-    <Solutions />
+    <Solutions solutions={solutions} />
     <Faq />
   </main>
   <Footer />
