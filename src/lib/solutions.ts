@@ -30,7 +30,10 @@ export const slugifier = (nom: string) =>
     .replace(/^-|-$/g, '');
 
 /** Logos absents de Prismic. Un logo ajouté dans Prismic passe toujours en premier. */
-const LOGOS_LOCAUX = ['gleamer', 'implicity', 'lifen', 'semeia', 'vera-health'];
+const LOGOS_LOCAUX = [
+  'azmed', 'gleamer', 'implicity', 'incepto', 'lifen',
+  'mammoscreen', 'milvue', 'semeia', 'vera-health',
+];
 
 /** L'ordre d'affichage suit celui des fiches ; une nouvelle solution arrive à la fin. */
 const ORDRE = Object.keys(fiches);
