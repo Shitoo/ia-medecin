@@ -1,0 +1,128 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Entete from '../../components/Entete.astro';
+import Pied from '../../components/Pied.astro';
+import Logo from '../../components/Logo.astro';
+import questionsFamilles from '../../data/questions-familles.json';
+import { ETATS, RESEAUX } from '../../lib/icones';
+import { familleDe, getSolutions } from '../../lib/solutions';
+import { typo } from '../../lib/typo';
+
+// Une page par solution qui possède une fiche dans src/data/fiches.json.
+export async function getStaticPaths() {
+  const solutions = (await getSolutions()).filter((s) => s.fiche);
+  return solutions.map((solution) => {
+    const f = familleDe(solution);
+    const famille = solutions.filter((s) => familleDe(s).id === f.id);
+    const autres = famille.filter((s) => s !== solution);
+    const debut = famille.indexOf(solution);
+    const voisines = autres.length
+      ? [...new Set([0, 1, 2].map((i) => autres[(debut + i) % autres.length]))]
+      : [];
+    return { params: { slug: solution.slug }, props: { solution, voisines } };
+  });
+}
+
+const { solution, voisines } = Astro.props;
+const fiche = solution.fiche!;
+const f = familleDe(solution);
+const nom = solution.name;
+const { entreprise } = fiche;
+const site = fiche.site ?? solution.url;
+
+const enBref = [
+  ['Pour qui', fiche.pourQui],
+  ['Spécialités', fiche.specialites],
+  ['S’intègre à', fiche.integration],
+  ['Essayer', fiche.essai],
+];
+const cartes = [
+  { titre: 'Dispositif médical', ...fiche.dispositifMedical },
+  { titre: 'Hébergement des données', ...fiche.hebergement },
+];
+const questions = [fiche.question, ...((questionsFamilles as Record<string, string[]>)[f.id] ?? [])];
+const trois = fiche.fonctions.length === 3;
+
+const RD = "font-family:'Red Hat Display',sans-serif;";
+const LARGEUR = 'max-width:1240px;margin:0 auto;box-sizing:border-box;';
+const H2 = `margin:0;${RD}font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance`;
+---
+
+<Layout title={`${nom} : présentation, fonctions et conformité | iamédecin`} description={typo(fiche.resume)}>
+<Entete />
+<main>
+<section style={`background:radial-gradient(70% 110% at 100% 0%,${f.line} 0%,${f.tint} 45%,#ffffff 100%)`}>
+<div style={`${LARGEUR}padding:clamp(16px,2vw,28px) 24px clamp(48px,6vw,88px)`}>
+<a href="/#solutions" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;color:#4b4a86;text-decoration:none"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Toutes les solutions</a>
+<div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,6vw,88px);align-items:center;margin-top:clamp(20px,3vw,44px)">
+<div style="flex:1.35 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;align-items:center;gap:16px"><Logo solution={solution} famille={f} taille={72} rayon={18} fond="#ffffff" /><p style="margin:0;font-weight:500;line-height:1.4"><span style={`color:${f.color}`}>{f.label}</span><br /><span style="color:#4b4a86">{solution.category}</span></p></div>
+<h1 style={`margin:0;${RD}font-weight:300;font-size:clamp(36px,4.3vw,58px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance`}><span style={`font-weight:600;color:${f.color}`}>{nom}</span> {typo(fiche.accroche)}</h1>
+<p style="margin:0;max-width:54ch;font-size:19px;line-height:1.55;color:#4b4a86">{typo(fiche.resume)}</p>
+{site && <div style="display:flex"><a href={site} target="_blank" rel="noopener" style="display:flex;align-items:center;min-height:52px;padding:0 26px;border-radius:10px;background:linear-gradient(90deg,#2c1fea,#140c86);color:#ffffff;font-weight:600;text-decoration:none">Visiter le site de {nom}</a></div>}
+</div>
+<div style={`flex:1 1 340px;min-width:0;box-sizing:border-box;padding:1.5px;border-radius:22px;background:linear-gradient(150deg,${f.line},${f.color})`}><dl style="margin:0;padding:clamp(10px,1.4vw,18px) clamp(22px,2.4vw,32px);border-radius:20.5px;background:#ffffff">
+{enBref.map(([titre, valeur], i) => (
+<div style={`padding:18px 0;border-top:${i ? '1px solid #e5e3f6' : '0'}`}><dt style={`font-size:15px;font-weight:500;color:${f.color}`}>{titre}</dt><dd style={`margin:4px 0 0;${RD}font-weight:500;font-size:18px;line-height:1.4;color:${/^Non (trouvé|relevé)/.test(valeur) ? '#5d5b8f' : '#14106b'}`}>{typo(valeur)}</dd></div>
+))}
+</dl></div>
+</div></div></section>
+
+<section style={`${LARGEUR}padding:0 24px`}><div style="border-top:1px solid #dcdaf3;border-bottom:1px solid #dcdaf3;padding:clamp(24px,3vw,36px) 0;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px"><h2 style={`margin:0;${RD}font-weight:600;font-size:22px;line-height:1.3`}>{entreprise.societe === nom ? 'L’entreprise' : typo(`L’entreprise : ${entreprise.societe}`)}</h2>
+{Object.keys(fiche.reseaux).length > 0 && <ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px">{Object.entries(fiche.reseaux).map(([cle, url]) => (
+<li><a href={url} target="_blank" rel="noopener" aria-label={`${nom} sur ${RESEAUX[cle].nom}`} style="display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid #c9c5ea;color:#14106b"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" set:html={RESEAUX[cle].trace} /></a></li>
+))}</ul>}</div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px 32px">
+{entreprise.faits.map((x) => (
+<div><dt style="font-size:15px;color:#4b4a86">{x.libelle}</dt><dd style={`margin:4px 0 0;${RD}font-weight:600;font-size:18px;line-height:1.4`}>{typo(x.valeur)}</dd></div>
+))}
+</dl>
+{entreprise.sources.length > 0 && <p style="margin:0;font-size:15px;color:#4b4a86">{entreprise.sources.length > 1 ? 'Sources' : 'Source'}{'\u00a0: '}{entreprise.sources.map((s, i) => <Fragment>{i > 0 && ', '}<a href={s.url} target="_blank" rel="noopener" style="text-underline-offset:3px">{s.libelle}</a></Fragment>)}. Relevé du 26 décembre 2026.</p>}
+</div></section>
+
+<section style={`${LARGEUR}padding:clamp(48px,6vw,88px) 24px 0;display:flex;flex-wrap:wrap;gap:20px clamp(32px,6vw,88px)`}>
+<div style="flex:1 1 280px"><h2 style={H2}><span style={`font-weight:600;color:${f.color}`}>{nom}</span> en détail</h2></div>
+<div style="flex:2.2 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px">
+{fiche.presentation.map((t, i) => <p style={`margin:0;max-width:68ch;font-size:${i ? 18 : 21}px;line-height:1.6;color:${i ? '#3a3879' : '#14106b'}`}>{typo(t)}</p>)}
+</div></section>
+
+<section style={`${LARGEUR}padding:clamp(48px,6vw,88px) 24px`}>
+<h2 style={H2}>Ce que <span style={`font-weight:600;color:${f.color}`}>{nom}</span> propose</h2>
+<div style={`display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,${trois ? 300 : 400}px),1fr));gap:0 clamp(32px,${trois ? 4 : 6}vw,${trois ? 56 : 88}px);margin-top:clamp(20px,2.6vw,36px)`}>
+{fiche.fonctions.map((x) => (
+<div style={`padding:24px 0;border-top:1px solid ${f.line};display:flex;flex-direction:column;gap:8px`}><h3 style={`margin:0;${RD}font-weight:600;font-size:22px;line-height:1.3`}>{typo(x.titre)}</h3><p style="margin:0;max-width:52ch;color:#4b4a86">{typo(x.texte)}</p></div>
+))}
+</div></section>
+
+<section style="background:#f5f5fc"><div style={`${LARGEUR}padding:clamp(48px,6vw,88px) 24px`}>
+<h2 style={H2}><span style="font-weight:600;color:#2c1fea">Conformité</span> et données de santé</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px;margin-top:clamp(24px,3vw,40px)">
+{cartes.map((c) => (
+<div style="flex:1 1 380px;min-width:0;box-sizing:border-box;padding:clamp(24px,2.6vw,36px);border-radius:20px;background:#ffffff;border:1px solid #e0def4;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-weight:500;color:#4b4a86">{c.titre}</p>
+<div style="display:flex;gap:14px;align-items:flex-start"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" style="flex:none" set:html={ETATS[c.etat]} /><h3 style={`margin:0;${RD}font-weight:600;font-size:22px;line-height:1.35`}>{typo(c.constat)}</h3></div>
+<p style="margin:0;max-width:52ch;color:#4b4a86">{typo(c.texte)}</p>
+{c.source && <a href={c.source} target="_blank" rel="noopener" style="margin-top:auto;align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:500;text-underline-offset:3px">Voir la source</a>}
+</div>
+))}
+</div>
+<p style="margin:20px 0 0;max-width:80ch;font-size:15px;color:#4b4a86">Informations annoncées par l’éditeur, relevées le 26 décembre 2026. Elles ne remplacent pas ses attestations.</p>
+</div></section>
+
+<section style="background:#f5f5fc;padding:0 clamp(0px,2vw,24px) clamp(0px,6vw,88px)"><div style="max-width:1288px;margin:0 auto;box-sizing:border-box;border-radius:24px;background:radial-gradient(90% 120% at 0% 100%,#2c1fea 0%,#140c86 48%,#0c0752 100%);color:#ffffff;padding:clamp(36px,5vw,64px) clamp(24px,5vw,72px);display:flex;flex-wrap:wrap;gap:28px 80px">
+<h2 style={`flex:1 1 300px;margin:0;${RD}font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.15;text-wrap:balance`}>Les questions à poser <span style="font-weight:600">avant de l’adopter</span></h2>
+<ul style="flex:1.4 1 400px;min-width:0;margin:0;padding:0;list-style:none">
+{questions.map((q, i) => <li style={`padding:${i ? 20 : 0}px 0 20px;border-top:${i ? '1px solid rgba(255,255,255,.2)' : '0'};${RD}font-weight:500;font-size:20px;line-height:1.4`}>{typo(q)}</li>)}
+</ul></div></section>
+
+{voisines.length > 0 && <section style={`${LARGEUR}padding:clamp(48px,6vw,88px) 24px`}>
+<h2 style={H2}><span style={`font-weight:600;color:${f.color}`}>Dans la même catégorie,</span> à découvrir aussi</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 40px;margin-top:clamp(16px,2vw,28px)">
+{voisines.map((s) => (
+<a href={s.lien} style="display:flex;gap:16px;padding:18px 0;color:#14106b;text-decoration:none"><Logo solution={s} famille={f} taille={52} rayon={13} fond="#ffffff" /><span style="display:flex;flex-direction:column;gap:4px;min-width:0"><span style={`${RD}font-weight:600;font-size:19px`}>{s.name}</span><span style="font-size:16px;color:#4b4a86">{s.description}</span></span></a>
+))}
+</div></section>}
+</main>
+<Pied />
+</Layout>

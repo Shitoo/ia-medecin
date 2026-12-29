@@ -1,5 +1,6 @@
 ---
 import Analytics from '@vercel/analytics/astro';
+import '../styles/global.css';
 
 interface Props {
   title: string;
@@ -33,34 +34,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     <meta property="og:description" content={description} />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300..700&family=Red+Hat+Text:wght@400..600&display=swap" />
   </head>
   <body>
-    <slot />
+    <div style="background:#ffffff;color:#14106b;font-family:'Red Hat Text',sans-serif;font-size:17px;line-height:1.5">
+      <slot />
+    </div>
     <Analytics />
   </body>
 </html>
-
-<style is:global>
-  *, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  html {
-    font-family: 'Switzer', system-ui, sans-serif;
-    color: #1a1a2e;
-    scroll-behavior: smooth;
-  }
-
-  body {
-    min-height: 100vh;
-    background-color: #ffffff;
-  }
-
-  p {
-    font-family: 'Inter', system-ui, sans-serif;
-  }
-</style>

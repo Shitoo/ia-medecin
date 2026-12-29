@@ -1,0 +1,18 @@
+{
+  "c": [
+    "Comment informer mes patients et recueillir leur accord ?",
+    "L’audio et la transcription sont-ils conservés, et combien de temps ?"
+  ],
+  "i": [
+    "Quelles études ont été publiées, et sur quelles populations ?",
+    "Que se passe-t-il quand l’IA et le radiologue ne sont pas d’accord ?"
+  ],
+  "p": [
+    "Puis-je remonter à la source de chaque réponse ?",
+    "Mes questions sont-elles conservées ou réutilisées ?"
+  ],
+  "s": [
+    "Combien de temps faut-il pour former l’équipe ?",
+    "Puis-je récupérer mes données si j’arrête ?"
+  ]
+}

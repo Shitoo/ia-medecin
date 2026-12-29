@@ -1,0 +1,18 @@
+---
+import type { Solution } from '../lib/solutions';
+
+const { solutions } = Astro.props as { solutions: Solution[] };
+---
+
+<section aria-label="Solutions référencées" style="padding:0">
+  <p style="margin:0 24px 24px;text-align:center;color:#4b4a86">Les {solutions.length} solutions référencées à ce jour</p>
+  <div class="bande"><div class="piste">
+    {[false, true].map((copie) => (
+      <div style="display:flex" aria-hidden={copie ? 'true' : undefined}>
+        {solutions.map((s) => (
+          <span style="display:flex;align-items:center;gap:10px;padding:0 24px;white-space:nowrap;font-family:'Red Hat Display',sans-serif;font-weight:600;font-size:18px">{s.logo && <img src={s.logo} alt="" width="34" height="34" decoding="async" style="width:34px;height:34px;border-radius:9px;object-fit:cover;border:1px solid #e5e3f6;box-sizing:border-box" />}{s.name}</span>
+        ))}
+      </div>
+    ))}
+  </div></div>
+</section>

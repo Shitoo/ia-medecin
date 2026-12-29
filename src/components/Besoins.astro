@@ -1,0 +1,58 @@
+---
+import Logo from './Logo.astro';
+import { FAMILLES } from '../lib/familles';
+import type { Solution } from '../lib/solutions';
+
+const { solutions } = Astro.props as { solutions: Solution[] };
+
+const BESOINS: [string, string, string[]][] = [
+  ['Je passe mes soirées sur les comptes rendus', 'c', ['Nabla', 'Tandem Health', 'Heidi Health']],
+  ['Je veux un second regard sur mes radiographies', 'i', ['Gleamer', 'AZmed', 'Milvue']],
+  ['J’ai une question clinique entre deux patients', 'p', ['MedGPT', 'Vera Health', 'Notaview']],
+  ['Je veux sécuriser mes prescriptions', 'p', ['Synapse Medicine', 'Posos', 'PulseLife']],
+  ['Je suis des patients chroniques à distance', 's', ['Resilience Care', 'Sêmeia', 'Implicity']],
+  ['Je croule sous les documents à classer', 's', ['Lifen', 'Parallel']],
+];
+
+const besoins = BESOINS.map(([label, id, noms]) => ({
+  label,
+  famille: FAMILLES.find((f) => f.id === id)!,
+  items: noms.flatMap((nom) => solutions.find((s) => s.name === nom) ?? []),
+})).filter((b) => b.items.length > 0);
+---
+
+<section id="besoin" style="max-width:1240px;margin:0 auto;box-sizing:border-box;padding:clamp(44px,4.6vw,66px) 24px clamp(56px,6vw,84px)">
+<div style="display:flex;flex-direction:column;gap:14px;margin-bottom:clamp(28px,3.4vw,48px)"><h2 style="margin:0;font-family:'Red Hat Display',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance"><span style="font-weight:600;color:#2c1fea">Partez de votre besoin,</span> pas du nom d’un outil</h2>
+<p style="margin:0;max-width:56ch;color:#4b4a86">Choisissez la phrase qui vous ressemble : voici des solutions qui y répondent.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:28px clamp(28px,4vw,64px);align-items:stretch">
+<div role="group" aria-label="Votre besoin" style="flex:1.1 1 330px;min-width:0;display:flex;flex-direction:column">
+{besoins.map((b, i) => (
+<button type="button" class="besoin" data-besoin={i} aria-pressed={i === 0 ? 'true' : 'false'} style={`--c:${b.famille.color}`}><span aria-hidden="true"></span>{b.label}</button>
+))}
+</div>
+<div aria-live="polite" style="flex:1 1 330px;min-width:0;display:flex">
+{besoins.map((b, i) => (
+<div data-choix={i} hidden={i !== 0} style={`flex:1;min-width:0;box-sizing:border-box;padding:1.5px;border-radius:22px;background:linear-gradient(150deg,${b.famille.line},${b.famille.color})`}>
+<div style={`box-sizing:border-box;height:100%;min-height:430px;padding:clamp(22px,2.6vw,34px);border-radius:20.5px;background:linear-gradient(180deg,#ffffff 55%,${b.famille.tint});display:flex;flex-direction:column;gap:6px`}>
+<p style={`margin:0 0 8px;font-weight:600;color:${b.famille.color}`}>{b.famille.label}</p>
+{b.items.map((s) => (
+<a href={s.lien} style="display:flex;gap:16px;padding:13px 0;color:#14106b;text-decoration:none"><Logo solution={s} famille={b.famille} />
+<span style="display:flex;flex-direction:column;gap:3px;min-width:0"><span style="font-family:'Red Hat Display',sans-serif;font-weight:600;font-size:18px">{s.name}</span><span style="font-size:15px;line-height:1.5;color:#4b4a86">{s.description}</span></span></a>
+))}
+<a href="/#solutions" data-usage={b.famille.id} style={`margin-top:auto;align-self:flex-start;display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;color:${b.famille.color};text-decoration:none`}>Voir toute la catégorie<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex:none"><circle cx="11" cy="11" r="10.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9.3 7.4l3.6 3.6-3.6 3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div></div>
+))}
+</div>
+</div>
+</section>
+
+<script>
+  const boutons = [...document.querySelectorAll<HTMLButtonElement>('[data-besoin]')];
+  const panneaux = [...document.querySelectorAll<HTMLElement>('[data-choix]')];
+  for (const bouton of boutons) {
+    bouton.addEventListener('click', () => {
+      for (const b of boutons) b.setAttribute('aria-pressed', String(b === bouton));
+      for (const p of panneaux) p.hidden = p.dataset.choix !== bouton.dataset.besoin;
+    });
+  }
+</script>

@@ -1,10 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Navbar from '../components/Navbar.astro';
+import Entete from '../components/Entete.astro';
 import Hero from '../components/Hero.astro';
-import Solutions from '../components/Solutions.astro';
+import Bande from '../components/Bande.astro';
+import Besoins from '../components/Besoins.astro';
+import Annuaire from '../components/Annuaire.astro';
+import Choisir from '../components/Choisir.astro';
+import Reperes from '../components/Reperes.astro';
 import Faq from '../components/Faq.astro';
-import Footer from '../components/Footer.astro';
+import Pied from '../components/Pied.astro';
 import { getSolutions } from '../lib/solutions';
 
 const solutions = await getSolutions();
@@ -14,15 +18,19 @@ const year = new Date().getFullYear();
 // Le nombre d'outils et l'année se mettent à jour à chaque déploiement
 // (Prismic redéploie le site à chaque publication).
 const title = `IA médicale : ${count} outils d'IA pour médecins en France (${year})`;
-const description = `Comparez ${count} solutions d'IA pour médecins en France : comptes rendus, aide à la prescription, radiologie, télésurveillance. Liste à jour en ${year}.`;
+const description = `Découvrez ${count} solutions d'IA pour médecins en France : comptes rendus, aide à la prescription, radiologie, télésurveillance. Liste à jour en ${year}.`;
 ---
 
 <Layout title={title} description={description}>
-  <Navbar />
+  <Entete />
   <main>
     <Hero />
-    <Solutions solutions={solutions} />
-    <Faq />
+    <Bande solutions={solutions} />
+    <Besoins solutions={solutions} />
+    <Annuaire solutions={solutions} />
+    <Choisir />
+    <Reperes />
+    <Faq total={count} />
   </main>
-  <Footer />
+  <Pied />
 </Layout>

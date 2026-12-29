@@ -1,0 +1,19 @@
+---
+import type { Famille } from '../lib/familles';
+import type { Solution } from '../lib/solutions';
+
+interface Props {
+  solution: Solution;
+  famille: Famille;
+  taille?: number;
+  rayon?: number;
+  fond?: string;
+}
+
+const { solution, famille, taille = 48, rayon = 12, fond = famille.tint } = Astro.props;
+const base = `flex:none;width:${taille}px;height:${taille}px;border-radius:${rayon}px;box-sizing:border-box;border:1px solid`;
+---
+
+{solution.logo
+  ? <img src={solution.logo} alt="" width={taille} height={taille} loading="lazy" decoding="async" style={`${base} #e5e3f6;object-fit:cover`} />
+  : <span aria-hidden="true" style={`${base} ${famille.line};display:grid;place-items:center;background:${fond};color:${famille.color};font-family:'Red Hat Display',sans-serif;font-weight:600;font-size:${Math.round(taille * 0.42)}px`}>{solution.name[0]}</span>}

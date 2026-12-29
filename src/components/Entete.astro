@@ -1,0 +1,51 @@
+---
+import { getSolutions, grouper } from '../lib/solutions';
+
+const solutions = await getSolutions();
+const familles = grouper(solutions).map((f) => ({
+  ...f,
+  categories: [...new Set(f.items.map((s) => s.category))].map((nom) => ({
+    nom,
+    total: f.items.filter((s) => s.category === nom).length,
+  })),
+}));
+---
+
+<header class="entete" style="max-width:1240px;margin:0 auto;padding:20px 24px;box-sizing:border-box;align-items:center;gap:8px 32px">
+<a href="/" aria-label="iamédecin, accueil" style="text-decoration:none;display:flex;min-height:44px;align-items:center"><span role="img" aria-label="iamédecin" style="display:flex;align-items:center;gap:9px;color:#14106b"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><defs><linearGradient id="lg1" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="60" y2="60"><stop stop-color="#1fb6f5"/><stop offset="1" stop-color="#2c1fea"/></linearGradient></defs><g fill="url(#lg1)"><path d="M2 14A12 12 0 0 1 14 2H27A2 2 0 0 1 29 4A25 25 0 0 1 4 29A2 2 0 0 1 2 27Z"/><path d="M62 14A12 12 0 0 0 50 2H37A2 2 0 0 0 35 4A25 25 0 0 0 60 29A2 2 0 0 0 62 27Z"/><path d="M2 50A12 12 0 0 0 14 62H27A2 2 0 0 0 29 60A25 25 0 0 0 4 35A2 2 0 0 0 2 37Z"/><path d="M62 50A12 12 0 0 1 50 62H37A2 2 0 0 1 35 60A25 25 0 0 1 60 35A2 2 0 0 1 62 37Z"/></g></svg><span style="font-family:'Red Hat Display',sans-serif;font-size:26px;line-height:1;letter-spacing:-.03em;white-space:nowrap"><span style="font-weight:400">ia</span><span style="font-weight:700">médecin</span></span></span></a>
+<nav aria-label="Navigation principale" style="display:flex;flex-wrap:wrap;gap:4px 28px;font-size:16px;font-weight:500">
+<a class="ms" href="/#solutions" style="display:flex;align-items:center;min-height:44px;color:#14106b;text-decoration:none">Solutions</a>
+<div data-menu><button type="button" class="mb" aria-expanded="false" aria-controls="menu-categories">Catégories<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div id="menu-categories" class="mp" hidden><div class="mc">
+<div class="mg"><div class="mi" aria-hidden="true"><img src="/logos/nabla.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/tandem-health.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/heidi-health.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/gleamer.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/tribun-health.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/medgpt.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/vera-health.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/notaview.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/synapse-medicine.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"><img src="/logos/posos.webp" alt="" style="width:44px;height:44px;border-radius:11px;object-fit:cover;box-shadow:0 6px 16px -8px rgba(20,16,107,.4)"></div>
+<p style="margin:0;font-family:'Red Hat Display',sans-serif;font-weight:300;font-size:28px;line-height:1.25;letter-spacing:-.01em">Trouvez l’outil <span style="font-weight:600;color:#2c1fea;display:inline-block">selon votre besoin</span></p>
+<a class="mt" href="/#solutions" data-usage="all">Voir les {solutions.length} solutions<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="mr">
+{familles.map((f) => (
+<div class="mf"><span aria-hidden="true" style={`flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:${f.tint}`}><Fragment set:html={f.icone} /></span><div style="min-width:0"><p style={`margin:0;min-height:44px;display:flex;align-items:center;font-family:'Red Hat Display',sans-serif;font-weight:600;font-size:18px;line-height:1.25;color:${f.color}`}>{f.label}</p><ul style="margin:0;padding:0;list-style:none">{f.categories.map((c) => (<li><a class="ml" href={`/?categorie=${encodeURIComponent(c.nom)}#solutions`} data-usage={f.id} data-categorie={c.nom}>{c.nom}<span style="color:#5d5b8f">{c.total}</span></a></li>))}</ul></div></div>
+))}
+</div></div></div></div>
+<a href="/#choisir" style="display:flex;align-items:center;min-height:44px;color:#14106b;text-decoration:none">Bien choisir</a>
+<a href="/#faq" style="display:flex;align-items:center;min-height:44px;color:#14106b;text-decoration:none">FAQ</a>
+</nav>
+</header>
+
+<script>
+  // Menu « Catégories » : survol à la souris, clic, toucher et clavier.
+  const zone = document.querySelector<HTMLElement>('[data-menu]');
+  const bouton = zone?.querySelector<HTMLButtonElement>('button');
+  const panneau = document.getElementById('menu-categories');
+  if (zone && bouton && panneau) {
+    let survol = false;
+    const ouvrir = (on: boolean) => {
+      panneau.hidden = !on;
+      bouton.setAttribute('aria-expanded', String(on));
+    };
+    zone.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { survol = true; ouvrir(true); } });
+    zone.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { survol = false; ouvrir(false); } });
+    bouton.addEventListener('click', (e) => { if (!(survol && e.detail)) ouvrir(panneau.hidden); });
+    zone.addEventListener('keydown', (e) => { if (e.key === 'Escape') { ouvrir(false); bouton.focus(); } });
+    zone.addEventListener('focusout', (e) => { if (!survol && !zone.contains(e.relatedTarget as Node | null)) ouvrir(false); });
+    panneau.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) ouvrir(false); });
+  }
+</script>

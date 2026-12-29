@@ -1,0 +1,1879 @@
+{
+  "Nabla": {
+    "accroche": "rédige vos comptes rendus de consultation",
+    "resume": "Nabla écoute l’échange avec le patient et prépare un compte rendu structuré, que vous relisez avant de l’envoyer dans votre logiciel.",
+    "site": null,
+    "pourQui": "Médecins en cabinet et établissements",
+    "specialites": "Toutes, avec des modèles par spécialité",
+    "integration": "Weda et Dr Santé sont cités ; l’éditeur annonce une dictée dans tous les logiciels",
+    "essai": "Essai gratuit",
+    "presentation": [
+      "Nabla est un assistant d’IA clinique qui prend en charge la rédaction du compte rendu de consultation. Pendant l’échange, l’outil écoute la conversation, repère les éléments médicaux et les organise dans un document structuré. Le médecin garde les yeux sur son patient, puis relit et corrige le texte avant de l’enregistrer.",
+      "L’outil couvre aussi ce qui entoure la consultation. La reconnaissance vocale permet de dicter dans le dossier patient ou le logiciel de cabinet. À partir du compte rendu, Nabla propose des codes CIM-10 que le médecin valide ou modifie. Chacun peut adapter la forme de ses notes à sa spécialité et à sa façon de rédiger.",
+      "Nabla s’adresse au médecin en cabinet comme aux établissements. Les éditeurs de logiciels médicaux peuvent également l’intégrer à leur propre produit grâce à une offre dédiée, Nabla Connect."
+    ],
+    "fonctions": [
+      {
+        "titre": "Compte rendu automatique",
+        "texte": "Rédigé à partir de la conversation, adaptable à votre spécialité et à vos habitudes."
+      },
+      {
+        "titre": "Dictée",
+        "texte": "La reconnaissance vocale s’utilise directement dans le dossier patient ou le logiciel de cabinet."
+      },
+      {
+        "titre": "Codage CIM-10",
+        "texte": "Des codes sont proposés à partir du compte rendu. Vous les validez ou les ajustez."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergement certifié HDS annoncé",
+      "texte": "Données hébergées dans l’Union européenne. Les attestations sont accessibles dans l’espace de confiance de l’éditeur.",
+      "source": "https://nabla.com/fr/blog/rgpd-hds-ai-act-ia-medicale"
+    },
+    "question": "Le transfert vers mon logiciel est-il automatique ou par copier-coller ?",
+    "entreprise": {
+      "societe": "Nabla Technologies",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2018"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "20 à 49 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "120 M$"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série C de 70 M$, juin 2025"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/838878155"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://nabla.com/press-release/nabla-raises-70m-series-c-to-deliver-agentic-ai-to-the-heart-of-clinical-workflows-bringing-total-funding-to-120m"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/nablahq/",
+      "x": "https://x.com/nabla_ai"
+    }
+  },
+  "Tandem Health": {
+    "accroche": "documente la consultation et répond à vos questions cliniques",
+    "resume": "Tandem transforme la consultation en compte rendu, en courriers et en codes médicaux, et répond à des questions cliniques en citant ses sources.",
+    "site": null,
+    "pourQui": "Médecins libéraux, cabinets et établissements",
+    "specialites": "Plus de 50, dont la cardiologie et la chirurgie",
+    "integration": "Plus de 100 dossiers patients annoncés",
+    "essai": "Forfait gratuit, et essai du forfait Pro",
+    "presentation": [
+      "Tandem Health est un assistant médical conçu en Suède et utilisé dans plusieurs pays d’Europe. Il rédige le compte rendu en temps réel à partir de la consultation, puis prépare les documents qui suivent : courrier d’adressage, arrêt de travail ou compte rendu de visite. Le texte se modifie au clavier ou à la voix.",
+      "Des codes de diagnostic et d’actes apparaissent à côté de la note, en CIM-10, NGAP et CCAM. Le médecin peut aussi poser une question clinique sans quitter la consultation. La réponse tient compte du contexte et renvoie vers la recommandation utilisée.",
+      "Le compte rendu, les codes et les documents se transfèrent ensuite vers le dossier patient en un clic, quand l’intégration existe. Selon l’éditeur, l’audio est supprimé une fois la transcription terminée et les comptes rendus ne sont pas rattachés à un patient identifié dans Tandem."
+    ],
+    "fonctions": [
+      {
+        "titre": "Compte rendu et documents",
+        "texte": "Le compte rendu est prêt à relire, puis se transfère en un clic vers le dossier patient."
+      },
+      {
+        "titre": "Aide au codage",
+        "texte": "Les codes de diagnostic et d’actes apparaissent à côté de la note. Vous validez avant tout transfert."
+      },
+      {
+        "titre": "Aide à la décision clinique",
+        "texte": "Posez une question pendant la consultation : la réponse renvoie vers sa source."
+      },
+      {
+        "titre": "Modèles personnalisés",
+        "texte": "La forme du compte rendu s’adapte à votre spécialité et à vos habitudes."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "L’éditeur l’annonce pour le compte rendu, l’aide au codage et l’aide à la décision clinique.",
+      "source": "https://tandemhealth.ai/fr/produit/securite-des-donnees"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Serveurs HDS annoncés",
+      "texte": "Données traitées et stockées dans des centres de données européens.",
+      "source": "https://tandemhealth.ai/fr/produit/securite-des-donnees"
+    },
+    "question": "Mon logiciel fait-il partie des intégrations disponibles en France ?",
+    "entreprise": {
+      "societe": "Tandem Health",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Stockholm, Suède"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2023"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "160 M$"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série B de 100 M$, septembre 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "dernière opération",
+          "url": "https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/tandem-health/",
+      "yt": "https://www.youtube.com/@tandemhealthtech"
+    }
+  },
+  "Heidi Health": {
+    "accroche": "allège vos notes, vos courriers et vos documents",
+    "resume": "Heidi rédige les notes à partir de la consultation ou d’une dictée, puis prépare les documents qui en découlent.",
+    "site": null,
+    "pourQui": "Médecins, paramédicaux et établissements",
+    "specialites": "Toutes, de la médecine générale à la chirurgie",
+    "integration": "Intégration au dossier patient annoncée, sans liste de logiciels trouvée",
+    "essai": "Forfait gratuit, et 14 jours d’essai du forfait Praticien",
+    "presentation": [
+      "Heidi Health est un assistant de documentation médicale né en Australie. Il transcrit la consultation, au cabinet, à l’hôpital, à domicile ou en téléconsultation, et en tire une note structurée. Le praticien choisit le modèle, l’adapte à sa manière de rédiger, puis relit le résultat.",
+      "La même consultation peut ensuite servir à produire d’autres documents : synthèse, courrier d’adressage, compte rendu opératoire ou bilan. L’application de bureau permet de dicter depuis n’importe quel écran et de capter l’audio d’une téléconsultation. Une fonction de recherche, Références, répond aux questions cliniques en indiquant ses sources.",
+      "Heidi s’utilise sur ordinateur et sur mobile, seul ou en équipe. L’éditeur le présente comme une aide administrative et précise qu’il ne s’agit pas d’un dispositif médical : la décision clinique et la validation des notes restent au praticien."
+    ],
+    "fonctions": [
+      {
+        "titre": "Notes de consultation",
+        "texte": "Transcription illimitée et notes structurées selon le format choisi, dès le forfait gratuit."
+      },
+      {
+        "titre": "Documents",
+        "texte": "Lettres d’adressage et autres documents préparés à partir de la note."
+      },
+      {
+        "titre": "Dictée sur ordinateur",
+        "texte": "L’application de bureau dicte depuis n’importe quel écran et capte l’audio des téléconsultations."
+      },
+      {
+        "titre": "Références",
+        "texte": "Des réponses cliniques accompagnées de leurs sources."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "info",
+      "constat": "Pas un dispositif médical, selon l’éditeur",
+      "texte": "Heidi se présente comme une aide administrative, au sens du règlement européen 2017/745.",
+      "source": "https://www.heidihealth.com/fr-fr/informations-legales/politique-utilisation"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergeur certifié HDS annoncé",
+      "texte": "Les données des utilisateurs français sont hébergées dans l’Union européenne par Amazon Web Services.",
+      "source": "https://www.heidihealth.com/fr-fr/informations-legales/politique-confidentialite"
+    },
+    "question": "Comment le compte rendu passe-t-il dans mon logiciel actuel ?",
+    "entreprise": {
+      "societe": "Heidi Health",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Melbourne, Australie"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2021"
+        },
+        {
+          "libelle": "Effectif",
+          "valeur": "Près de 600 personnes"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "436,6 M$, dont 240 M$ de financement de croissance"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série C de 100 M$, septembre 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "dernière opération",
+          "url": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation"
+        },
+        {
+          "libelle": "fondation",
+          "url": "https://www.startupdaily.net/topic/funding/best-in-tech-scaleup-of-the-year-turns-unicorn-after-140m-series-c/"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/heidi/",
+      "x": "https://twitter.com/tryheidi",
+      "ig": "https://www.instagram.com/tryheidi/",
+      "fb": "https://www.facebook.com/tryheidi"
+    }
+  },
+  "Loquii": {
+    "accroche": "transcrit la consultation, avec un hébergement en France",
+    "resume": "Loquii est l’IA vocale du groupe Equasens. Elle transcrit la consultation ou la dictée et la range dans un modèle de compte rendu.",
+    "site": null,
+    "pourQui": "Médecins en cabinet",
+    "specialites": "Médecine de ville",
+    "integration": "MédiStory, et d’autres logiciels du groupe Equasens",
+    "essai": "100 crédits offerts à la création du compte",
+    "presentation": [
+      "Loquii est l’assistant vocal médical du groupe français Equasens, connu pour ses logiciels de santé. Le micro recueille l’échange avec le patient ou une dictée. L’IA repère ensuite le vocabulaire clinique, reconnaît les médicaments et les posologies, puis range les informations dans un modèle de compte rendu.",
+      "Le médecin obtient un résumé prêt à relire. Chaque élément peut être retracé jusqu’au passage de la transcription dont il est issu, ce qui facilite la vérification. Loquii rédige aussi des courriers et des lettres d’adressage à partir d’une dictée.",
+      "L’outil est proposé dans MédiStory, l’un des logiciels du groupe. L’éditeur met en avant une conservation minimale : les données servent à produire le compte rendu, puis sont supprimées à la fin de la session. Elles sont traitées et hébergées en France."
+    ],
+    "fonctions": [
+      {
+        "titre": "Résumé de consultation",
+        "texte": "Les éléments médicaux de l’échange sont repérés et résumés, prêts à relire."
+      },
+      {
+        "titre": "Dictée et courriers",
+        "texte": "Courriers, lettres d’adressage et comptes rendus rédigés à la voix."
+      },
+      {
+        "titre": "Suppression en fin de session",
+        "texte": "Selon l’éditeur, les données servent à produire le compte rendu, puis sont supprimées."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergeur certifié HDS annoncé",
+      "texte": "Données traitées et hébergées en France.",
+      "source": "https://loquii.ai/mentions-legales/"
+    },
+    "question": "Loquii fonctionne-t-il avec mon logiciel, s’il n’est pas du groupe Equasens ?",
+    "entreprise": {
+      "societe": "Equasens",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Villers-lès-Nancy"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "1996"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "500 à 999 salariés"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/403561137"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/loquii/",
+      "x": "https://x.com/loquii_ai",
+      "ig": "https://www.instagram.com/loquii_ai",
+      "fb": "https://www.facebook.com/loquiiai"
+    }
+  },
+  "Gleamer": {
+    "accroche": "pré-analyse radiographies, scanners et mammographies",
+    "resume": "Gleamer réunit plusieurs IA de radiologie : détection, mesures et préparation du compte rendu.",
+    "site": null,
+    "pourQui": "Radiologues et centres d’imagerie",
+    "specialites": "Radiologie, urgences, sénologie",
+    "integration": "Système d’information de radiologie (RIS)",
+    "essai": "Non trouvé sur le site",
+    "presentation": [
+      "Gleamer développe des logiciels d’IA qui préparent la lecture des examens d’imagerie. L’éditeur s’est fait connaître avec BoneView, dédié à la radiographie osseuse, puis a étendu sa gamme au thorax, au sein et au scanner. L’ensemble est réuni sous le nom de Gleamer Copilot.",
+      "Chaque module traite un type d’examen. BoneView signale les lésions osseuses et intègre l’âge osseux et les mesures. ChestView analyse les radiographies du thorax, BreastView les mammographies 2D et 3D, LungCT et BoneCT les scanners. Les résultats alimentent un compte rendu prérempli, que le radiologue complète et signe.",
+      "La suite s’adresse aux radiologues, en centre d’imagerie comme à l’hôpital. L’interface est commune à tous les modules, pour en apprendre un nouveau sans repartir de zéro. Depuis mars 2026, Gleamer appartient au groupe américain RadNet, au sein de sa filiale DeepHealth."
+    ],
+    "fonctions": [
+      {
+        "titre": "Os et articulations",
+        "texte": "BoneView repère les lésions osseuses et calcule l’âge osseux et des mesures."
+      },
+      {
+        "titre": "Thorax",
+        "texte": "ChestView analyse les radiographies, LungCT les scanners."
+      },
+      {
+        "titre": "Sein",
+        "texte": "BreastView couvre les mammographies 2D et 3D."
+      },
+      {
+        "titre": "Compte rendu",
+        "texte": "L’IA préremplit le compte rendu dans vos propres modèles."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "Annoncé pour BoneView, ChestView, BreastView, BoneCT et LungCT.",
+      "source": "https://www.gleamer.ai/privacy-policy"
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Quels modules sont inclus, et lesquels sont en option ?",
+    "entreprise": {
+      "societe": "Gleamer",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Saint-Mandé"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2017"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "50 à 99 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Série B de 27 M€ en 2023"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Rachat par RadNet, mars 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/834105470"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://deephealth.com/press-releases/radnet-acquires-gleamer-making-radnets-deephealth-the-largest-provider-of-radiology-clinical-ai-solutions-worldwide/"
+        },
+        {
+          "libelle": "levée de 2023",
+          "url": "https://european-biotechnology.com/latest-news/gleamer-raises-eur27m-in-series-b-funding-round/"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/gleamer/"
+    }
+  },
+  "AZmed": {
+    "accroche": "détecte fractures et anomalies sur les radiographies",
+    "resume": "AZmed propose Rayvolve pour la radiographie et Rayscan pour le scanner, en appui de la lecture du radiologue.",
+    "site": null,
+    "pourQui": "Radiologues et établissements",
+    "specialites": "Radiologie, urgences, orthopédie",
+    "integration": "PACS et console d’interprétation",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "AZmed est un éditeur français d’IA pour la radiologie. Sa gamme Rayvolve porte sur la radiographie : fractures, luxations, épanchements, anomalies du thorax, mesures et âge osseux. Une seconde gamme, Rayscan, s’intéresse au scanner et à la détection de nodules.",
+      "L’analyse se fait en arrière-plan. Les résultats s’affichent dans la console d’interprétation du radiologue, à côté des images, sans ouvrir une autre application. AZreport s’appuie sur ces détections pour préparer un brouillon de compte rendu, que le médecin corrige, valide et signe.",
+      "L’outil peut servir de seconde lecture pour un radiologue ou d’appui dans un service d’urgences. L’éditeur propose une démonstration pour montrer l’intégration au système d’archivage d’images et ce que demande un déploiement."
+    ],
+    "fonctions": [
+      {
+        "titre": "Traumatologie",
+        "texte": "Fractures, luxations et épanchements articulaires signalés sur la radiographie."
+      },
+      {
+        "titre": "Thorax",
+        "texte": "Principales anomalies cardiaques et pulmonaires détectées et classées."
+      },
+      {
+        "titre": "Mesures et âge osseux",
+        "texte": "Angles et longueurs calculés automatiquement, âge osseux de l’enfant estimé."
+      },
+      {
+        "titre": "Compte rendu",
+        "texte": "AZreport rédige le compte rendu de radiographie. Vous validez et signez."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "L’éditeur annonce aussi une autorisation de la FDA aux États-Unis.",
+      "source": "https://azmed.co/fr/our-products"
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Quelles performances sur une population comparable à la mienne ?",
+    "entreprise": {
+      "societe": "AZmed",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Laval"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2018"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "20 à 49 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Au moins 16,2 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série A de 15 M€, février 2024"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/841673601"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://tech.eu/2024/02/20/french-medtech-azmed-raises-eur15m/"
+        },
+        {
+          "libelle": "levée précédente",
+          "url": "https://www.maddyness.com/2019/09/05/azmed-leve-1-2-million-euros/"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/azmed-co/",
+      "x": "https://twitter.com/azmed_ai",
+      "yt": "https://www.youtube.com/@AZmed_AI"
+    }
+  },
+  "Milvue": {
+    "accroche": "détecte et mesure sur la radiographie, de l’enfant à l’adulte",
+    "resume": "Milvue analyse chaque cliché dès l’acquisition et renvoie ses résultats dans votre système d’imagerie.",
+    "site": null,
+    "pourQui": "Radiologues, urgences et centres d’imagerie",
+    "specialites": "Radiologie, urgences, téléradiologie",
+    "integration": "RIS et PACS",
+    "essai": "Compte gratuit pour TechCare Report, démonstration pour le reste",
+    "presentation": [
+      "Milvue est une IA française dédiée à la radiographie. La Milvue Suite analyse chaque cliché dès l’acquisition, chez l’adulte comme chez l’enfant. Elle recherche des fractures, des luxations et des épanchements articulaires, ainsi que plusieurs anomalies du thorax comme le pneumothorax ou les nodules.",
+      "Les examens où l’IA signale une anomalie remontent dans la liste de travail, ce qui aide à traiter d’abord les plus urgents. Les mesures sont calculées automatiquement. Les résultats reviennent dans le système d’imagerie, dans le même dossier que les images d’origine.",
+      "Un second produit, TechCare Report, se charge de la rédaction. Il combine la dictée du radiologue, les résultats de l’IA et les mesures pour produire un compte rendu complet à relire. Milvue s’adresse aux cabinets de ville, aux hôpitaux et aux groupes de téléradiologie."
+    ],
+    "fonctions": [
+      {
+        "titre": "Détection",
+        "texte": "Fractures, luxations et épanchements, ainsi que plusieurs pathologies thoraciques."
+      },
+      {
+        "titre": "Priorisation",
+        "texte": "La liste de travail fait remonter les examens à regarder d’abord."
+      },
+      {
+        "titre": "Mesures",
+        "texte": "Mesures automatiques sur la radiographie."
+      },
+      {
+        "titre": "Compte rendu",
+        "texte": "TechCare Report rédige un compte rendu complet, à relire et à valider."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "Annoncé pour la Milvue Suite. TechCare Report n’est pas un dispositif médical.",
+      "source": "https://www.milvue.com/faq/"
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Les résultats s’affichent-ils dans ma console actuelle ?",
+    "entreprise": {
+      "societe": "Milvue",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2018"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "20 à 49 salariés"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série A de plus de 9 M$, janvier 2022"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/841005432"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.bioworld.com/articles/514799-milvue-plans-north-american-launch-of-ai-medical-imaging-system-following-9m-series-a-round"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/milvue/",
+      "yt": "https://www.youtube.com/@milvue",
+      "ig": "https://www.instagram.com/milvue/"
+    }
+  },
+  "Incepto": {
+    "accroche": "donne accès à plusieurs IA de radiologie sur une plateforme",
+    "resume": "Incepto sélectionne, installe et suit des applications d’IA d’imagerie, les siennes et celles de partenaires.",
+    "site": null,
+    "pourQui": "Services et centres d’imagerie",
+    "specialites": "Radiologie et imagerie médicale",
+    "integration": "Système d’imagerie existant",
+    "essai": "Non trouvé sur le site",
+    "presentation": [
+      "Incepto est une plateforme qui donne accès à plusieurs applications d’IA en imagerie médicale. Un service de radiologie évite ainsi de choisir, d’installer et de maintenir séparément chaque outil. Le catalogue réunit des solutions de partenaires et des développements propres à Incepto.",
+      "La plateforme reçoit les examens, les oriente vers l’application adaptée et renvoie les résultats au même endroit. Un tableau de bord suit l’usage et les performances dans le temps. TANGO, son outil de rédaction, prépare des comptes rendus déjà remplis avec les conclusions de l’IA.",
+      "L’accompagnement fait partie de l’offre : choix des applications, intégration, formation et suivi après le déploiement. Incepto convient surtout aux services et aux groupes d’imagerie qui veulent utiliser plusieurs IA sans multiplier les contrats et les interfaces."
+    ],
+    "fonctions": [
+      {
+        "titre": "Un catalogue d’applications",
+        "texte": "Plus de 30 outils d’imagerie annoncés, accessibles par une seule plateforme."
+      },
+      {
+        "titre": "Un circuit unique",
+        "texte": "Les examens sont envoyés vers la bonne application et les résultats reviennent au même endroit."
+      },
+      {
+        "titre": "Un suivi de l’usage",
+        "texte": "Un tableau de bord mesure l’utilisation et les performances."
+      },
+      {
+        "titre": "Un accompagnement",
+        "texte": "Une équipe aide au cadrage, au déploiement et à l’adoption."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "info",
+      "constat": "À vérifier application par application",
+      "texte": "La plateforme réunit plusieurs outils : demandez la classe de chacun de ceux que vous utiliserez.",
+      "source": "https://incepto-medical.com/"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Certificat HDS publié",
+      "texte": "L’éditeur met son certificat à disposition dans ses mentions légales.",
+      "source": "https://incepto-medical.com/legal-notice-gdpr-privacy-policy"
+    },
+    "question": "Puis-je n’activer qu’une ou deux applications ?",
+    "entreprise": {
+      "societe": "Incepto Medical",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2018"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "50 à 99 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Au moins 32,6 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série B de 27 M€, septembre 2022"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/834926131"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.frenchweb.fr/serie-b-imagerie-medicale-incepto-leve-27-millions-deuros-aupres-de-lbo-france/435434"
+        }
+      ]
+    },
+    "reseaux": {}
+  },
+  "MammoScreen": {
+    "accroche": "appuie la lecture des mammographies de dépistage",
+    "resume": "MammoScreen, développé par Therapixel, analyse ensemble les mammographies 2D, 3D et les examens antérieurs.",
+    "site": null,
+    "pourQui": "Radiologues qui lisent des mammographies",
+    "specialites": "Radiologie, sénologie",
+    "integration": "PACS, RIS et consoles de lecture",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "MammoScreen est une IA d’aide à la lecture des mammographies, conçue par la société niçoise Therapixel. Elle analyse ensemble les images 2D, la tomosynthèse et les examens antérieurs, puis signale au radiologue les zones à examiner de plus près.",
+      "Le logiciel évalue aussi la densité mammaire et la qualité des images, estime un risque de cancer et préremplit une partie du compte rendu. Le radiologue retrouve les résultats dans son environnement de lecture habituel et reste responsable de la conclusion.",
+      "L’installation se fait à distance. Une passerelle dans le centre récupère les images, les anonymise et les envoie vers un hébergement certifié pour les données de santé. Selon l’éditeur, elles sont supprimées du cloud après traitement."
+    ],
+    "fonctions": [
+      {
+        "titre": "Aide à la lecture",
+        "texte": "Les images 2D et 3D sont analysées en même temps que les examens précédents."
+      },
+      {
+        "titre": "Densité et qualité",
+        "texte": "La densité mammaire et la qualité des images sont évaluées."
+      },
+      {
+        "titre": "Compte rendu",
+        "texte": "Une partie du compte rendu se remplit automatiquement."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "L’éditeur annonce aussi une autorisation de la FDA aux États-Unis.",
+      "source": "https://www.mammoscreen.fr/"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Certification HDS annoncée",
+      "texte": "Les images sont anonymisées avant l’envoi vers le cloud.",
+      "source": "https://www.mammoscreen.fr/integration"
+    },
+    "question": "Comment l’outil s’articule-t-il avec la seconde lecture du dépistage organisé ?",
+    "entreprise": {
+      "societe": "Therapixel",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Nice"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2013"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "20 à 49 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Plus de 20 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série B de 15 M€, mai 2022"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/793920521"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://tech.eu/2022/05/12/therapixel-raises-eur15-million-to-boost-ai-driven-mammography-reading/"
+        },
+        {
+          "libelle": "total levé",
+          "url": "https://www.elaia.com/wp-content/uploads/2022/05/PR_Therapixel_SeriesB_funding-announcement-EN-final.pdf"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/therapixel/",
+      "ig": "https://www.instagram.com/mammoscreen/",
+      "fb": "https://www.facebook.com/therapixel/"
+    }
+  },
+  "Tribun Health": {
+    "accroche": "numérise l’anatomopathologie et y intègre l’IA",
+    "resume": "Avec CaloPix, Tribun Health gère les lames numériques, le partage entre sites et le recours à des applications d’IA.",
+    "site": null,
+    "pourQui": "Laboratoires et services d’anatomopathologie",
+    "specialites": "Anatomopathologie",
+    "integration": "Système du laboratoire, scanners de lames, stockage",
+    "essai": "Rendez-vous sur demande",
+    "presentation": [
+      "Tribun Health édite des logiciels pour l’anatomopathologie numérique. Une fois les lames numérisées, sa plateforme CaloPix devient l’espace de travail du pathologiste : images, dossiers et listes de travail y sont réunis.",
+      "Le partage est l’un des principaux usages. Un cas peut être présenté à un confrère d’un autre site pour un second avis, sans transporter les lames. La plateforme se connecte aussi à des applications d’IA d’analyse d’image, dont les résultats s’affichent dans le même environnement.",
+      "CaloPix Archive prend en charge la conservation des images, qui sont volumineuses. L’ensemble communique avec le système d’information du laboratoire et les scanners de lames. Il s’adresse aux laboratoires et aux établissements qui passent au numérique, sur un ou plusieurs sites."
+    ],
+    "fonctions": [
+      {
+        "titre": "Gestion des lames",
+        "texte": "Listes de travail, images et échanges réunis au même endroit."
+      },
+      {
+        "titre": "Seconds avis à distance",
+        "texte": "Un dossier se partage avec un autre pathologiste sans déplacer les lames."
+      },
+      {
+        "titre": "Applications d’IA",
+        "texte": "La plateforme se connecte à des outils d’analyse d’image."
+      },
+      {
+        "titre": "Archivage",
+        "texte": "Les images sont conservées selon leur cycle de vie."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE (IVDR) annoncé",
+      "texte": "Au titre du règlement sur les dispositifs de diagnostic in vitro.",
+      "source": "https://www.tribun.health/fr/homepage"
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Quels scanners de lames sont compatibles ?",
+    "entreprise": {
+      "societe": "Tribun Health",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2011"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "20 à 49 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Au moins 20 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série B de 15 M€, septembre 2023"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538927120"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://goodwinlaw.com/en/news-and-events/news/2023/09/announcements-technology-tribun-health-secures-15-million"
+        },
+        {
+          "libelle": "levée précédente",
+          "url": "https://tissuepathology.com/2019/07/16/tribvn-healthcare-raises-e5-million-to-finance-its-international-expansion-and-the-development-of-its-ai-solutions/"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/tribun-health/",
+      "x": "https://twitter.com/Tribun_health",
+      "yt": "https://www.youtube.com/@tribunhealth"
+    }
+  },
+  "MedGPT": {
+    "accroche": "répond à vos questions médicales, en français",
+    "resume": "MedGPT est l’assistant conversationnel de Synapse Medicine. Il informe sur les recommandations médicales et le bon usage des produits de santé.",
+    "site": null,
+    "pourQui": "Professionnels de santé",
+    "specialites": "Toutes",
+    "integration": "Accès en ligne",
+    "essai": "Accès en ligne avec inscription",
+    "presentation": [
+      "MedGPT est un assistant conversationnel réservé aux professionnels de santé, développé par la société bordelaise Synapse Medicine. On lui pose une question en langage courant et il répond en français, sur les recommandations médicales ou le bon usage des produits de santé.",
+      "Il peut travailler à partir d’un document PDF joint à la question et étendre sa recherche aux publications scientifiques. L’historique permet de reprendre une conversation. L’éditeur anime aussi un club d’utilisateurs, qui participe à l’évolution de l’outil.",
+      "MedGPT sert à trouver une information, pas à gérer un dossier. L’éditeur demande de ne saisir aucune donnée qui permettrait d’identifier un patient, comme un nom ou un numéro de sécurité sociale. La réponse reste à vérifier avant toute décision."
+    ],
+    "fonctions": [
+      {
+        "titre": "Questions en langage courant",
+        "texte": "Recommandations médicales et bon usage des produits de santé."
+      },
+      {
+        "titre": "Ajout de PDF",
+        "texte": "Un document peut être joint à la question."
+      },
+      {
+        "titre": "Publications scientifiques",
+        "texte": "La recherche peut être étendue à la littérature."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information. L’éditeur demande de ne saisir aucune donnée identifiante de patient.",
+      "source": null
+    },
+    "question": "Quelles sources sont utilisées, et à quel rythme sont-elles mises à jour ?",
+    "entreprise": {
+      "societe": "Synapse Medicine",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Bordeaux"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2017"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "50 à 99 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "35 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série B de 25 M€, mars 2022"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/827466590"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.lejournaldesentreprises.com/article/le-bordelais-synapse-medicine-boucle-une-troisieme-levee-de-25-millions-deuros-1864505"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/synapse-medicine/",
+      "x": "https://twitter.com/SynapseMedicine"
+    }
+  },
+  "Vera Health": {
+    "accroche": "cherche la réponse clinique et classe ses sources",
+    "resume": "Vera cherche dans la littérature et les recommandations, évalue la solidité de chaque source, puis construit sa réponse.",
+    "site": null,
+    "pourQui": "Cliniciens et étudiants",
+    "specialites": "Toutes",
+    "integration": "Accès en ligne",
+    "essai": "Gratuit avec des identifiants professionnels",
+    "presentation": [
+      "Vera Health est un moteur de réponse clinique fondé par deux Français et installé à San Francisco. Il cherche dans plus de 60 millions d’articles, selon l’éditeur, ainsi que dans des recommandations, des références sur le médicament et des essais cliniques.",
+      "Vera évalue les sources avant de répondre. Le type d’étude, la date, l’autorité de la publication et la population étudiée entrent en compte, pour donner plus de poids aux preuves solides. La réponse est ensuite construite selon la spécialité, le contexte du patient et les recommandations locales.",
+      "Les cas d’usage sont concrets : vérifier une posologie ou un seuil, comparer des options thérapeutiques, choisir un premier bilan. Selon l’éditeur, un filtre retire les éléments identifiants des questions avant leur traitement. Plusieurs sociétés savantes américaines y donnent accès à leurs recommandations."
+    ],
+    "fonctions": [
+      {
+        "titre": "Recherche large",
+        "texte": "Plus de 60 millions d’articles annoncés, avec des recommandations et des références sur le médicament."
+      },
+      {
+        "titre": "Sources évaluées",
+        "texte": "Type d’étude, date, autorité et population sont pris en compte."
+      },
+      {
+        "titre": "Réponse adaptée",
+        "texte": "La spécialité, le contexte du patient et les recommandations locales orientent la réponse."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE annoncé",
+      "texte": "Pour Vera Search, au titre du règlement européen. La classe n’est pas précisée sur les pages consultées.",
+      "source": "https://verahealth.ai/fr/home"
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Les recommandations françaises sont-elles prioritaires dans les réponses ?",
+    "entreprise": {
+      "societe": "Vera Health",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "San Francisco, États-Unis"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2024"
+        },
+        {
+          "libelle": "Effectif",
+          "valeur": "12 personnes, selon Y Combinator"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "32 M$"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série A de 28,5 M$, octobre 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.journaldunet.com/intelligence-artificielle/1557223-vera-health-boucle-sa-serie-a-et-porte-ses-fonds-leves-a-32-millions-de-dollars/"
+        },
+        {
+          "libelle": "fondation et effectif",
+          "url": "https://www.ycombinator.com/companies/vera-health"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/vera-health-ai/",
+      "x": "https://x.com/verahealthai",
+      "ig": "https://www.instagram.com/verahealth.ai/"
+    }
+  },
+  "Notaview": {
+    "accroche": "met les recommandations à portée des généralistes",
+    "resume": "Notaview associe un moteur de recherche, un assistant et des fiches rédigées par des médecins à partir des recommandations françaises.",
+    "site": null,
+    "pourQui": "Généralistes, internes et remplaçants",
+    "specialites": "Médecine générale",
+    "integration": "Web, iOS et Android",
+    "essai": "Compte gratuit, et 7 jours d’accès complet",
+    "presentation": [
+      "Notaview est une base de connaissances et un assistant d’IA créés par deux médecins, Estelle Touboul et Maxime Boistelle. L’outil vise d’abord les généralistes, les internes et les remplaçants, qui ont besoin d’une réponse fiable pendant la consultation ou en garde.",
+      "Le contenu repose sur des fiches rédigées par des médecins à partir des recommandations de la HAS et des sociétés savantes. Les fiches sur les médicaments reprennent la base publique de l’ANSM. L’assistant s’appuie sur ces ressources et cite la source de chaque réponse, pour la vérifier rapidement.",
+      "Notaview fonctionne sur ordinateur et sur mobile, avec des scores cliniques en complément. L’éditeur se dit indépendant de l’industrie pharmaceutique et indique ne stocker aucune donnée de patient. Des offres existent pour les maisons de santé, les CPTS et les cabinets de groupe."
+    ],
+    "fonctions": [
+      {
+        "titre": "Réponses sourcées",
+        "texte": "Chaque réponse cite sa source : HAS, ANSM, PubMed ou sociétés savantes."
+      },
+      {
+        "titre": "Fiches maladies",
+        "texte": "Rédigées par des médecins à partir des dernières recommandations."
+      },
+      {
+        "titre": "Fiches médicaments",
+        "texte": "Issues de la base publique de l’ANSM."
+      },
+      {
+        "titre": "Scores cliniques",
+        "texte": "Accessibles avec l’abonnement."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "info",
+      "constat": "Aucune donnée patient stockée, selon l’éditeur",
+      "texte": "L’outil est conçu pour être utilisé sans information nominative.",
+      "source": "https://www.notaview.fr/infos/faq"
+    },
+    "question": "À quand remonte la dernière mise à jour de la fiche que je consulte ?",
+    "entreprise": {
+      "societe": "Notaview",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2023"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/953813128"
+        }
+      ]
+    },
+    "reseaux": {
+      "ig": "https://www.instagram.com/notaview.fr/",
+      "fb": "https://www.facebook.com/people/Notaview/61556564562020/"
+    }
+  },
+  "Synapse Medicine": {
+    "accroche": "sécurise la prescription dans les logiciels médicaux",
+    "resume": "Synapse Medicine fournit une base de données du médicament et des modules d’aide à la prescription, intégrés aux logiciels de santé.",
+    "site": null,
+    "pourQui": "Éditeurs de logiciels, établissements et professionnels",
+    "specialites": "Toutes, médecins et pharmaciens",
+    "integration": "Logiciels de santé, par modules et API",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "Synapse Medicine est une entreprise bordelaise spécialisée dans le bon usage du médicament. Elle ne vend pas un logiciel de prescription autonome : ses modules s’ajoutent aux logiciels de santé existants, dans lesquels les soignants travaillent déjà.",
+      "Synapse Secure en est le cœur. Cette suite contrôle la prescription et la dispensation, représente les interactions médicamenteuses dans un schéma interactif et repère les prescriptions à risque chez les plus de 65 ans. Elle s’appuie sur une base de données du médicament et prend en charge l’Ordonnance Numérique.",
+      "Les éditeurs l’intègrent sous forme d’API ou de composants prêts à l’emploi, avec un accompagnement pour obtenir leurs certifications. L’entreprise propose aussi un copilote d’aide à la décision, une application pour les patients et MedGPT, son assistant conversationnel."
+    ],
+    "fonctions": [
+      {
+        "titre": "Sécurité de la prescription",
+        "texte": "Des contrôles accompagnent la prescription et la dispensation."
+      },
+      {
+        "titre": "Base de données",
+        "texte": "Une base sur les médicaments et les produits de santé."
+      },
+      {
+        "titre": "Copilote",
+        "texte": "Une aide à la décision médicale par l’IA."
+      },
+      {
+        "titre": "Ordonnance numérique",
+        "texte": "Des modules compatibles avec l’Ordonnance Numérique."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIb",
+      "texte": "Annoncé pour ses modules de sécurisation de la prescription.",
+      "source": "https://www.synapse-medicine.com/fr/synapse-secure"
+    },
+    "hebergement": {
+      "etat": "info",
+      "constat": "Cadre aligné sur le référentiel HDS",
+      "texte": "C’est la formule de l’éditeur. Demandez l’attestation de l’hébergeur.",
+      "source": "https://www.synapse-medicine.com/fr/solutions/maintenance-support"
+    },
+    "question": "Mon logiciel intègre-t-il déjà Synapse ?",
+    "entreprise": {
+      "societe": "Synapse Medicine",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Bordeaux"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2017"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "50 à 99 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "35 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série B de 25 M€, mars 2022"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/827466590"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.lejournaldesentreprises.com/article/le-bordelais-synapse-medicine-boucle-une-troisieme-levee-de-25-millions-deuros-1864505"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/synapse-medicine/",
+      "yt": "https://www.youtube.com/channel/UCpuabNzpDrp8BsFkfxOb69w",
+      "fb": "https://www.facebook.com/synapsemedfr/"
+    }
+  },
+  "Posos": {
+    "accroche": "vérifie la prescription au cœur des logiciels",
+    "resume": "Posos fournit aux éditeurs de logiciels des modules qui structurent, vérifient et recommandent des prescriptions.",
+    "site": null,
+    "pourQui": "Éditeurs de logiciels de santé",
+    "specialites": "Toutes, médecins et pharmaciens",
+    "integration": "Logiciels de santé, par API",
+    "essai": "Environnement de test pour les éditeurs",
+    "presentation": [
+      "Posos fournit une technologie de sécurisation du médicament aux éditeurs de logiciels de santé. Le médecin ne l’utilise donc pas directement : il en bénéficie dans son logiciel, au moment où il rédige ou vérifie une ordonnance.",
+      "La technologie transforme une note ou une dictée en ordonnance structurée, puis la compare au dossier. Elle relie par exemple une allergie à l’amoxicilline à toute la classe des pénicillines, repère deux anti-inflammatoires prescrits ensemble ou calcule une posologie adaptée au patient.",
+      "Chaque réponse indique la règle appliquée et sa source. L’éditeur précise que ces résultats sont calculés à partir du profil du patient, et non générés librement par un modèle de langage. Posos annonce une utilisation en France, en Belgique et au Luxembourg."
+    ],
+    "fonctions": [
+      {
+        "titre": "Ordonnance structurée",
+        "texte": "La dictée devient une ordonnance exploitable par le logiciel."
+      },
+      {
+        "titre": "Contrôle de la prescription",
+        "texte": "Allergies, redondances et associations déconseillées sont signalées."
+      },
+      {
+        "titre": "Posologie",
+        "texte": "La dose est calculée pour le patient, par exemple au poids chez l’enfant."
+      },
+      {
+        "titre": "Réponses expliquées",
+        "texte": "Chaque réponse indique sa règle et sa source."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIb",
+      "texte": "Annoncé pour ses modules cliniques, selon le règlement européen 2017/745.",
+      "source": "https://www.posos.co/certification"
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Quels logiciels de cabinet intègrent Posos aujourd’hui ?",
+    "entreprise": {
+      "societe": "Posos",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Amiens"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2017"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "50 à 99 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Au moins 11,8 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série A de 9,8 M€, octobre 2022"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/833942030"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.lejournaldesentreprises.com/article/la-medtech-posos-leve-98-millions-deuros-pour-reduire-les-erreurs-medicamenteuses-2047524"
+        },
+        {
+          "libelle": "levée précédente",
+          "url": "https://www.lejournaldesentreprises.com/article/posos-leve-2-millions-deuros-pour-limiter-les-erreurs-medicamenteuses-349497"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/posos/",
+      "x": "https://twitter.com/posos_tech",
+      "ig": "https://www.instagram.com/posos_tech/"
+    }
+  },
+  "PulseLife": {
+    "accroche": "réunit l’information médicale et le médicament",
+    "resume": "PulseLife répond aux questions médicales et donne accès à des contenus conçus avec des sociétés savantes.",
+    "site": null,
+    "pourQui": "Médecins, internes et étudiants",
+    "specialites": "Toutes, avec des outils par spécialité",
+    "integration": "Mobile, et logiciels ouverts dans Google Chrome",
+    "essai": "Gratuit sur mobile, premier mois Premium offert",
+    "presentation": [
+      "PulseLife, anciennement 360 medics, est une application d’information médicale née à Lyon. Elle réunit une base de données du médicament, un moteur de recherche dans des sources de référence et un assistant d’IA qui répond aux questions des soignants.",
+      "Sa particularité tient à ses outils cliniques : calculateurs, scores, algorithmes de décision et cas pratiques, conçus avec une centaine de sociétés savantes françaises et internationales. L’éditeur annonce 1 500 pathologies couvertes et s’appuie sur des sources publiques comme la HAS.",
+      "PulseLife s’utilise sur mobile et sur ordinateur. Une extension pour Google Chrome la rend accessible depuis un logiciel de cabinet en ligne, sans changer d’écran. En septembre 2026, l’entreprise a racheté Invivox, spécialiste de la formation des professionnels de santé."
+    ],
+    "fonctions": [
+      {
+        "titre": "Assistant médical",
+        "texte": "Des réponses par IA aux questions sur le médicament et les pathologies."
+      },
+      {
+        "titre": "Outils cliniques",
+        "texte": "Scores, arbres de décision et algorithmes par spécialité."
+      },
+      {
+        "titre": "Dans le dossier patient",
+        "texte": "L’extension Chrome rend PulseLife accessible depuis un logiciel en ligne."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "info",
+      "constat": "Classe IIb annoncée, périmètre à préciser",
+      "texte": "La page sécurité annonce un marquage CE, mais les conditions d’utilisation disent que les services ne sont pas un dispositif médical.",
+      "source": "https://pulselife.com/politique-de-securite"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergeur certifié HDS annoncé",
+      "texte": "Données hébergées à Paris, chez Scaleway.",
+      "source": "https://pulselife.com/politique-de-securite"
+    },
+    "question": "Quelles fonctions précises sont couvertes par le marquage CE ?",
+    "entreprise": {
+      "societe": "360 Medical",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Lyon"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2014"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "20 à 49 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "10 M€ levés en 2021"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Rachat d’Invivox, septembre 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/799630942"
+        },
+        {
+          "libelle": "levée de 2021",
+          "url": "https://www.lejournaldesentreprises.com/article/lapplication-sante-360-medics-soigne-son-developpement-europeen-1705018"
+        },
+        {
+          "libelle": "rachat d’Invivox",
+          "url": "https://www.cfnews.net/L-actualite/Build-up/PulseLife-acquiert-de-nouvelles-connaissances-738133"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/pulselife/",
+      "x": "https://twitter.com/PulseLifeFR",
+      "ig": "https://www.instagram.com/pulselife_fr",
+      "yt": "https://www.youtube.com/@PulseLifeFR",
+      "fb": "https://www.facebook.com/PulseLifeFR"
+    }
+  },
+  "PaperDoc": {
+    "accroche": "explore et résume la littérature scientifique",
+    "resume": "PaperDoc réunit une recherche d’articles, un outil de résumé et une veille automatisée.",
+    "site": null,
+    "pourQui": "Médecins et chercheurs",
+    "specialites": "Toutes, médecins et chercheurs",
+    "integration": "Accès en ligne",
+    "essai": "Inscription en ligne",
+    "presentation": [
+      "PaperDoc est un outil français de recherche et de veille scientifique pour les professionnels de santé et les chercheurs. Son moteur donne accès à plus de 225 millions d’articles, selon l’éditeur, avec des filtres par année, nombre de citations ou qualité de la revue.",
+      "Plusieurs assistants couvrent les étapes du travail bibliographique. Archie aide à interroger la littérature, Archie Cab’ se concentre sur les recommandations de la HAS et PaperDoc.AI résume les articles. Les publications utiles se rangent dans des collections.",
+      "La fonction « Mes actualités » automatise la veille sur les sujets choisis, ce qui évite de relancer les mêmes recherches chaque semaine. PaperDoc existe sur le web et sur mobile. Un résumé fait gagner du temps, mais l’article d’origine reste la référence avant de modifier une pratique."
+    ],
+    "fonctions": [
+      {
+        "titre": "Recherche d’articles",
+        "texte": "Plus de 225 millions d’articles annoncés, à filtrer par année, citations ou qualité de la revue."
+      },
+      {
+        "titre": "Résumé",
+        "texte": "PaperDoc.AI résume vos articles scientifiques."
+      },
+      {
+        "titre": "Veille",
+        "texte": "« Mes actualités » automatise le suivi de vos sujets."
+      },
+      {
+        "titre": "Recommandations HAS",
+        "texte": "Archie Cab’ est consacré aux recommandations de la HAS."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "question": "Comment vérifier un résumé avec l’article d’origine ?",
+    "entreprise": {
+      "societe": "PaperDoc",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2021"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "3 à 5 salariés"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/900654559"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/paperdocapp/",
+      "ig": "https://www.instagram.com/paperdoc_app/",
+      "yt": "https://www.youtube.com/@PaperDoc-App",
+      "fb": "https://www.facebook.com/people/PaperDoc/100088590441358/"
+    }
+  },
+  "Resilience Care": {
+    "accroche": "suit vos patients entre deux rendez-vous",
+    "resume": "Resilience propose la télésurveillance en oncologie, en gastroentérologie et en psychiatrie.",
+    "site": null,
+    "pourQui": "Équipes d’oncologie, de gastroentérologie et de psychiatrie",
+    "specialites": "Oncologie, gastroentérologie, psychiatrie",
+    "integration": "Non trouvé sur le site",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "Resilience Care édite des solutions de télésurveillance médicale pour l’oncologie, la gastroentérologie et la psychiatrie. Le patient signale ses symptômes depuis une application mobile, et l’équipe soignante suit son état entre deux consultations.",
+      "En cas d’aggravation, une alerte automatique prévient les soignants, qui peuvent contacter le patient ou adapter la prise en charge. En psychiatrie, des infirmiers de coordination traitent ces alertes et gardent le lien entre le patient et son équipe.",
+      "Chaque spécialité a son produit : Resilience PRO en oncologie, GutyCare en gastroentérologie et Edra PRO en psychiatrie. Seul Resilience PRO est présenté comme remboursé par l’Assurance Maladie. L’entreprise travaille aussi avec des équipes de recherche clinique."
+    ],
+    "fonctions": [
+      {
+        "titre": "Suivi à distance",
+        "texte": "Les symptômes signalés par le patient sont suivis en temps réel entre deux consultations."
+      },
+      {
+        "titre": "Alertes",
+        "texte": "Une alerte automatique part en cas d’aggravation."
+      },
+      {
+        "titre": "Infirmiers de coordination",
+        "texte": "En psychiatrie, un infirmier spécialisé traite les alertes et fait le lien avec l’équipe."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "Annoncé pour Resilience PRO, GutyCare et Edra PRO. GutyCare n’est pas inscrit sur la liste des produits remboursables.",
+      "source": "https://www.resilience.care/fr/securite-conformite"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergeurs certifiés HDS annoncés",
+      "texte": "Données hébergées en France.",
+      "source": "https://www.resilience.care/fr/securite-conformite"
+    },
+    "question": "Qui traite les alertes le soir et le week-end ?",
+    "entreprise": {
+      "societe": "Resilience",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2021"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "100 à 199 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "45 M€, puis 25 M$ en 2024"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Levée de 25 M$, mai 2024"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/893834713"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.maddyness.com/2024/05/21/resilience-leve-25-millions-de-dollars-pour-deployer-sa-telesurveillance-medicale-a-linternational/"
+        },
+        {
+          "libelle": "levées précédentes",
+          "url": "https://www.frenchweb.fr/serie-a-40-millions-pour-resilience-afin-de-reinventer-la-facon-de-soigner-le-cancer/431739"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/resiliencecare/",
+      "ig": "https://www.instagram.com/resilience.care/"
+    }
+  },
+  "Sêmeia": {
+    "accroche": "surveille à distance les maladies chroniques",
+    "resume": "Avec MedicWise, Sêmeia collecte et analyse les données de patients chroniques et prévient l’équipe soignante. Son domaine d’origine est la néphrologie.",
+    "site": null,
+    "pourQui": "Équipes qui suivent des patients chroniques",
+    "specialites": "Néphrologie, cardiologie, pneumologie, hépatologie, psychiatrie",
+    "integration": "Biologie de ville, mesures et questionnaires",
+    "essai": "Non trouvé sur le site",
+    "presentation": [
+      "Sêmeia développe MedicWise, une plateforme de télésurveillance des maladies chroniques. L’entreprise a commencé par la néphrologie avec NephroWise, puis a décliné son outil pour d’autres spécialités, dont la cardiologie, la pneumologie, l’hépatologie et la santé mentale.",
+      "La plateforme réunit automatiquement les résultats de biologie, les paramètres et les questionnaires du patient. Elle en tire des alertes hiérarchisées, adaptées au patient et au service, pour aider l’équipe à repérer qui doit être revu en priorité.",
+      "La télésurveillance est prescrite par un professionnel de santé et suivie par l’équipe soignante. Sêmeia indique une prise en charge à 100 % par l’Assurance Maladie pour les patients en affection de longue durée, avec un forfait mensuel versé au médecin. Les conditions sont à vérifier pour chaque pathologie."
+    ],
+    "fonctions": [
+      {
+        "titre": "Collecte automatique",
+        "texte": "Biologie, paramètres et questionnaires sont réunis sans saisie manuelle."
+      },
+      {
+        "titre": "Alertes et plans de suivi",
+        "texte": "Des alertes personnalisées signalent les patients à revoir."
+      },
+      {
+        "titre": "Plusieurs spécialités",
+        "texte": "Des déclinaisons existent en néphrologie, cardiologie, pneumologie, hépatologie et santé mentale, entre autres."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE, classe IIa",
+      "texte": "Annoncé pour MedicWise, selon le règlement européen 2017/745.",
+      "source": "https://semeia.io/securite-conformite"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergeur certifié HDS annoncé",
+      "texte": "Données hébergées en France par OVHcloud.",
+      "source": "https://semeia.io/securite-conformite"
+    },
+    "question": "Ma spécialité est-elle prise en charge dans le droit commun ?",
+    "entreprise": {
+      "societe": "Sêmeia",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Toulouse"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2017"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Levée de 21 M€, mai 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.xange.vc/press/semeia-21m-raise"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/semeia/"
+    }
+  },
+  "Implicity": {
+    "accroche": "trie les alertes des prothèses cardiaques",
+    "resume": "Implicity réunit les données des prothèses cardiaques implantables et aide à repérer les alertes qui comptent.",
+    "site": null,
+    "pourQui": "Cardiologues et équipes de rythmologie",
+    "specialites": "Cardiologie, rythmologie",
+    "integration": "Plateforme en ligne, sans installation",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "Implicity est une plateforme française de télésurveillance pour les patients porteurs d’une prothèse cardiaque implantable, comme un pacemaker ou un défibrillateur. Elle a été fondée par le cardiologue Arnaud Rosier.",
+      "Chaque fabricant dispose de son propre système de suivi. Implicity rassemble les données de toutes les marques au même endroit, ce qui évite de passer d’un portail à l’autre. Des algorithmes aident ensuite à prioriser les alertes de fibrillation atriale et à analyser les tracés de certains moniteurs implantables.",
+      "La plateforme s’utilise en ligne, sans installation. Quand un appareil ne transmet plus, elle peut envoyer un SMS au patient pour l’aider à se reconnecter. Elle s’adresse aux cardiologues et aux centres de rythmologie qui suivent de nombreux patients à distance."
+    ],
+    "fonctions": [
+      {
+        "titre": "Une seule plateforme",
+        "texte": "Elle réunit les données des prothèses de tous les fabricants."
+      },
+      {
+        "titre": "Tri des alertes",
+        "texte": "Une IA aide à classer et prioriser les alertes de fibrillation atriale."
+      },
+      {
+        "titre": "Analyse d’ECG",
+        "texte": "Un algorithme aide à repérer les arythmies enregistrées par les moniteurs implantables Medtronic."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "oui",
+      "constat": "Marquage CE annoncé",
+      "texte": "Pour ses algorithmes. L’analyse d’ECG est de classe I, selon l’ancienne directive.",
+      "source": "https://www.implicity.com/fr/telesurveillance-prothese-cardiaque/"
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Hébergeur de données de santé",
+      "texte": "L’éditeur se déclare hébergeur HDS en France.",
+      "source": "https://www.implicity.com/fr/securite-de-l-information/"
+    },
+    "question": "Qui traite les alertes le soir et le week-end ?",
+    "entreprise": {
+      "societe": "Implicity",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2016"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "50 à 99 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Au moins 60 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Levée de 35 M€, septembre 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/820529089"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.frenchweb.fr/implicity-leve-35-millions-deuros-pour-passer-du-tri-des-alertes-a-la-cardiologie-predictive/463361"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/implicity-france/",
+      "x": "https://x.com/ImplicityHealth",
+      "yt": "https://www.youtube.com/@implicityfrance8719"
+    }
+  },
+  "Parallel": {
+    "accroche": "automatise le codage et l’administratif hospitalier",
+    "resume": "Parallel déploie des agents d’IA pour le codage médical, le pilotage de l’activité et les tâches répétitives des établissements.",
+    "site": null,
+    "pourQui": "Hôpitaux, cliniques et services d’information médicale",
+    "specialites": "Établissements de santé, départements d’information médicale",
+    "integration": "Outils de l’établissement",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "Parallel conçoit des agents d’IA pour le travail administratif des hôpitaux et des cliniques. Son premier usage est le codage médical : l’agent lit les documents d’un séjour et propose des diagnostics en CIM-10 et des actes en CCAM ou CSARR.",
+      "Chaque proposition s’accompagne d’extraits du dossier et de la règle de codage correspondante. Les équipes du département d’information médicale peuvent donc la vérifier avant de l’accepter. Elles peuvent aussi interroger les documents d’un séjour en langage courant.",
+      "Un module de pilotage suit les indicateurs de l’établissement et les compare aux données nationales. Parallel s’intègre aux logiciels déjà en place, sans les remplacer. L’outil concerne les établissements plutôt que les cabinets de ville."
+    ],
+    "fonctions": [
+      {
+        "titre": "Codage médical",
+        "texte": "Chaque séjour est analysé, et les recommandations citent des sources officielles."
+      },
+      {
+        "titre": "Pilotage",
+        "texte": "Les indicateurs se comparent aux données nationales et s’interrogent en langage courant."
+      },
+      {
+        "titre": "Tâches répétitives",
+        "texte": "Des agents prennent en charge une partie du travail administratif."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Certification HDS annoncée",
+      "texte": "Données et sauvegardes hébergées dans l’Union européenne.",
+      "source": "https://www.beparallel.com/fr/security"
+    },
+    "question": "Qui valide les codes proposés avant la facturation ?",
+    "entreprise": {
+      "societe": "Parallel",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2024"
+        },
+        {
+          "libelle": "Effectif",
+          "valeur": "40 personnes, selon Y Combinator"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "23,5 M$"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série A de 20 M$, mars 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "dernière opération",
+          "url": "https://tech.eu/2026/03/19/parallel-raises-20m-to-scale-ai-solutions-for-hospital-administration/"
+        },
+        {
+          "libelle": "levée précédente",
+          "url": "https://tech.eu/2025/04/03/y-combinator-backed-french-startup-parallel-raises-35m-for-ai-healthcare-agent/"
+        },
+        {
+          "libelle": "fondation et effectif",
+          "url": "https://www.ycombinator.com/companies/parallel"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/beparallel/"
+    }
+  },
+  "Lifen": {
+    "accroche": "range les documents médicaux dans le bon dossier",
+    "resume": "Lifen Intégration reconnaît les documents reçus et les classe dans le dossier patient de l’établissement.",
+    "site": null,
+    "pourQui": "Établissements de santé et secrétariats médicaux",
+    "specialites": "Établissements de santé, secrétariats médicaux",
+    "integration": "Dossier patient informatisé et MSSanté",
+    "essai": "Démonstration sur demande",
+    "presentation": [
+      "Lifen aide les établissements de santé à faire circuler leurs documents médicaux. Avec Lifen Intégration, l’IA lit les documents reçus, reconnaît le patient, la date et le type de document, puis les range dans le dossier patient informatisé.",
+      "L’outil traite les pièces jointes de la messagerie sécurisée MSSanté, les documents papier numérisés et les comptes rendus d’appareils. L’identité du patient est rapprochée du fichier administratif de l’établissement pour éviter les erreurs de dossier. Selon le réglage, l’intégration demande deux clics ou se fait automatiquement.",
+      "Lifen s’occupe aussi de l’envoi : les comptes rendus partent vers les correspondants par MSSanté, Apicrypt ou courrier. L’éditeur annonce plus de 800 établissements utilisateurs. L’outil concerne en premier lieu les secrétariats médicaux et les directions informatiques."
+    ],
+    "fonctions": [
+      {
+        "titre": "Classement automatique",
+        "texte": "L’IA lit le document et propose le bon patient et le bon emplacement."
+      },
+      {
+        "titre": "Toutes les sources",
+        "texte": "Pièces jointes MSSanté, papier et comptes rendus d’appareils suivent le même circuit."
+      },
+      {
+        "titre": "Envoi des comptes rendus",
+        "texte": "Les correspondants les reçoivent par MSSanté, Apicrypt ou courrier."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Certification HDS annoncée",
+      "texte": "L’éditeur annonce aussi la norme ISO 27001.",
+      "source": "https://www.lifen.fr/nos-expertises/securite-des-donnees-de-sante"
+    },
+    "question": "Que se passe-t-il quand l’IA hésite entre deux patients ?",
+    "entreprise": {
+      "societe": "Lifen",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Paris"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2015"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "100 à 199 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "Près de 80 M€"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Série C de 50 M€, novembre 2021"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/809854060"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.maddyness.com/2021/11/15/lifen-sante-medtech-hopitaux/"
+        },
+        {
+          "libelle": "total levé",
+          "url": "https://www.frenchweb.fr/lifen-la-startup-qui-digitalise-lhopital-sans-jamais-apparaitre-a-lecran/454591"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/lifen/",
+      "x": "https://twitter.com/lifenhealth"
+    }
+  },
+  "Doctolib": {
+    "accroche": "ajoute un assistant IA à la consultation",
+    "resume": "L’Assistant de consultation de Doctolib écoute l’échange, prépare une synthèse et, dans son logiciel médical, complète le dossier.",
+    "site": "https://info.doctolib.fr/solution/assistant-de-consultation/",
+    "pourQui": "Médecins et autres soignants",
+    "specialites": "Médecine de ville et autres professions de santé",
+    "integration": "Logiciel médical et agenda Doctolib",
+    "essai": "30 jours d’essai gratuit",
+    "presentation": [
+      "Doctolib est surtout connu pour la prise de rendez-vous en ligne. L’entreprise propose aussi un Assistant de consultation, qui écoute l’échange avec le patient et prépare une synthèse à partir d’un modèle personnalisable.",
+      "Le soignant relit et valide chaque synthèse. Les antécédents et les constantes sont codifiés, et des courriers peuvent être générés à partir du texte. Avec le logiciel médical de Doctolib, les informations validées complètent directement le dossier du patient.",
+      "L’assistant fonctionne aussi sans ce logiciel, mais l’intégration au dossier et la génération de courriers ne sont alors pas incluses. Selon l’éditeur, l’audio est supprimé après la consultation et la transcription est conservée 48 heures. Le patient doit être informé de l’utilisation de l’outil."
+    ],
+    "fonctions": [
+      {
+        "titre": "Synthèse de consultation",
+        "texte": "Elle est structurée selon un modèle que vous pouvez personnaliser."
+      },
+      {
+        "titre": "Codage des maladies",
+        "texte": "Les codes sont proposés à partir de la consultation."
+      },
+      {
+        "titre": "Courriers",
+        "texte": "Ils sont générés à partir de la synthèse, avec l’offre réservée aux clients Doctolib."
+      },
+      {
+        "titre": "Audio non conservé",
+        "texte": "L’enregistrement est supprimé après la consultation, et la transcription gardée 48 heures."
+      }
+    ],
+    "dispositifMedical": {
+      "etat": "non",
+      "constat": "Information non trouvée",
+      "texte": "Nous n’avons pas trouvé cette information sur les pages consultées. Cela ne veut pas dire que la solution est non conforme.",
+      "source": null
+    },
+    "hebergement": {
+      "etat": "oui",
+      "constat": "Certification HDS annoncée",
+      "texte": "Données hébergées en Europe.",
+      "source": "https://info.doctolib.fr/solution/assistant-de-consultation/"
+    },
+    "question": "Que perd-on sans le logiciel médical de Doctolib ?",
+    "entreprise": {
+      "societe": "Doctolib",
+      "faits": [
+        {
+          "libelle": "Siège",
+          "valeur": "Levallois-Perret"
+        },
+        {
+          "libelle": "Création",
+          "valeur": "2013"
+        },
+        {
+          "libelle": "Effectif en France, 2024",
+          "valeur": "1 000 à 1 999 salariés"
+        },
+        {
+          "libelle": "Fonds levés",
+          "valeur": "500 M€ en 2022, en capital et en dette"
+        },
+        {
+          "libelle": "Dernière opération",
+          "valeur": "Entrée de la famille Saadé au capital, décembre 2026"
+        }
+      ],
+      "sources": [
+        {
+          "libelle": "registre officiel des entreprises",
+          "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/794598813"
+        },
+        {
+          "libelle": "dernière opération",
+          "url": "https://www.economiematin.fr/doctolib-rodolphe-saade-investissement-capital"
+        },
+        {
+          "libelle": "levée de 2022",
+          "url": "https://next.ink/brief-article/doctolib-leve-500-millions-deuros-sa-valorisation-atteint-58-milliards-deuros/"
+        }
+      ]
+    },
+    "reseaux": {
+      "li": "https://www.linkedin.com/company/doctolib/",
+      "ig": "https://www.instagram.com/doctolibpro/",
+      "fb": "https://www.facebook.com/doctolibpro",
+      "tt": "https://www.tiktok.com/@doctolib"
+    }
+  }
+}

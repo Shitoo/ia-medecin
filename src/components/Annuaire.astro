@@ -1,0 +1,111 @@
+---
+import Logo from './Logo.astro';
+import { grouper, type Solution } from '../lib/solutions';
+
+const { solutions } = Astro.props as { solutions: Solution[] };
+const familles = grouper(solutions);
+
+// Texte de recherche sans accents ni majuscules (« médecin » trouve « medecin »).
+const normaliser = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+---
+
+<section id="solutions" style="background:#f5f5fc">
+<div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:14px">
+<h2 style="margin:0;font-family:'Red Hat Display',sans-serif;font-weight:300;font-size:clamp(30px,3.4vw,44px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance"><span style="font-weight:600;color:#2c1fea">Les solutions IA</span> pour les médecins</h2>
+<p style="margin:0;max-width:56ch;color:#4b4a86">Une sélection de solutions d’intelligence artificielle et de produits intégrant l’IA pour les médecins en France.</p>
+</div>
+<div style="flex:0 1 380px;min-width:260px;display:flex;flex-direction:column;gap:8px">
+<label for="recherche" style="font-size:15px;font-weight:500">Rechercher une solution</label>
+<input id="recherche" type="search" autocomplete="off" placeholder="Un nom, un usage, une spécialité" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border-radius:10px;border:1px solid #a9a6d8;background:#ffffff;font:inherit;font-size:16px;color:#14106b" />
+</div>
+</div>
+<div role="group" aria-label="Filtrer par usage" style="display:flex;flex-wrap:wrap;gap:10px">
+<button type="button" class="onglet" data-onglet="all" aria-pressed="true" style="--c:#2c1fea">Toutes ({solutions.length})</button>
+{familles.map((f) => (
+<button type="button" class="onglet" data-onglet={f.id} aria-pressed="false" style={`--c:${f.color}`}>{f.label} ({f.items.length})</button>
+))}
+</div>
+<p id="annuaire-statut" class="cache" aria-live="polite"></p>
+{familles.map((f) => (
+<section data-famille={f.id} aria-label={f.label} style={`display:flex;flex-wrap:wrap;gap:20px 48px;padding:clamp(24px,3vw,40px);border-radius:20px;background:#ffffff;border:1px solid ${f.line}`}>
+<div style="flex:1 1 240px;max-width:100%;display:flex;flex-direction:column;gap:10px">
+<h3 style={`margin:0;font-family:'Red Hat Display',sans-serif;font-size:28px;line-height:1.2;font-weight:600;color:${f.color}`}>{f.label}</h3>
+<p style="margin:0;font-family:'Red Hat Display',sans-serif;font-size:19px;line-height:1.4;font-weight:400;color:#4b4a86">{f.sub}</p>
+</div>
+<ul style="flex:3 1 560px;min-width:0;max-width:100%;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:8px 32px">
+{f.items.map((s) => (
+<li data-recherche={normaliser(`${s.name} ${s.category} ${s.description} ${f.label}`)}><a href={s.lien} target={s.fiche ? undefined : '_blank'} rel={s.fiche ? undefined : 'noopener'} style="display:flex;gap:16px;padding:14px 0;color:#14106b;text-decoration:none"><Logo solution={s} famille={f} />
+<span style="display:flex;flex-direction:column;gap:3px;min-width:0">
+<span style="font-family:'Red Hat Display',sans-serif;font-weight:600;font-size:18px">{s.name}</span>
+<span style={`font-size:14px;font-weight:500;color:${f.color}`}>{s.category}</span>
+<span style="font-size:15px;line-height:1.5;color:#4b4a86">{s.description}</span>
+</span></a></li>
+))}
+</ul>
+</section>
+))}
+<div id="annuaire-vide" hidden style="padding:40px;border-radius:20px;background:#ffffff;display:flex;flex-direction:column;align-items:flex-start;gap:16px">
+<p style="margin:0">Aucune solution ne correspond à cette recherche. Essayez un usage, comme « radiologie » ou « compte rendu ».</p>
+<button type="button" id="annuaire-reset" style="min-height:44px;padding:0 18px;border-radius:10px;border:1px solid #c9c5fa;background:#ffffff;color:#2c1fea;font:inherit;font-weight:600;cursor:pointer">Afficher toutes les solutions</button>
+</div>
+</div>
+</section>
+
+<script>
+  const champ = document.getElementById('recherche') as HTMLInputElement;
+  const onglets = [...document.querySelectorAll<HTMLButtonElement>('[data-onglet]')];
+  const groupes = [...document.querySelectorAll<HTMLElement>('[data-famille]')];
+  const vide = document.getElementById('annuaire-vide')!;
+  const statut = document.getElementById('annuaire-statut')!;
+  let usage = 'all';
+
+  const normaliser = (t: string) =>
+    t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’]/g, '’');
+
+  function filtrer() {
+    const mots = normaliser(champ.value).split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const groupe of groupes) {
+      let visibles = 0;
+      for (const li of groupe.querySelectorAll<HTMLElement>('[data-recherche]')) {
+        const ok = mots.every((m) => li.dataset.recherche!.includes(m));
+        li.hidden = !ok;
+        if (ok) visibles++;
+      }
+      groupe.hidden = visibles === 0 || (usage !== 'all' && groupe.dataset.famille !== usage);
+      if (!groupe.hidden) total += visibles;
+    }
+    for (const o of onglets) o.setAttribute('aria-pressed', String(o.dataset.onglet === usage));
+    vide.hidden = total > 0;
+    statut.textContent = mots.length || usage !== 'all' ? `${total} solution${total > 1 ? 's' : ''}` : '';
+  }
+
+  function choisir(id: string, texte = '') {
+    usage = id;
+    champ.value = texte;
+    filtrer();
+  }
+
+  champ.addEventListener('input', filtrer);
+  for (const o of onglets) {
+    o.addEventListener('click', () => { usage = o.dataset.onglet!; filtrer(); });
+  }
+  document.getElementById('annuaire-reset')!.addEventListener('click', () => { choisir('all'); champ.focus(); });
+
+  // Les liens du menu et des blocs filtrent sur place, sans recharger la page.
+  document.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    const lien = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-usage]');
+    if (!lien) return;
+    e.preventDefault();
+    choisir(lien.dataset.usage!, lien.dataset.categorie ?? '');
+    history.replaceState(null, '', '/#solutions');
+    document.getElementById('solutions')!.scrollIntoView();
+  });
+
+  // Arrivée depuis une fiche : /?categorie=Radiologie#solutions
+  const categorie = new URLSearchParams(location.search).get('categorie');
+  if (categorie) choisir('all', categorie);
+</script>

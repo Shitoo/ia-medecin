@@ -1,0 +1,23 @@
+---
+import { getSolutions, grouper } from '../lib/solutions';
+
+const familles = grouper(await getSolutions());
+const annee = new Date().getFullYear();
+---
+
+<footer id="suite" style="background:linear-gradient(68deg,#f4f3fd 0%,#e9e7f9 52%,#dedbf5 100%)">
+<div style="max-width:1240px;margin:0 auto;box-sizing:border-box;padding:clamp(56px,7vw,96px) 24px 28px">
+<div class="pied" style="box-sizing:border-box;padding:clamp(28px,3.6vw,48px) clamp(22px,3.2vw,44px);border-radius:20px;background:#ffffff">
+<div class="pm"><div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px"><svg width="84" height="84" viewBox="0 0 64 64" role="img" aria-label="iamédecin"><defs><linearGradient id="lg2" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="60" y2="60"><stop stop-color="#1fb6f5"/><stop offset="1" stop-color="#2c1fea"/></linearGradient></defs><g fill="url(#lg2)"><path d="M2 14A12 12 0 0 1 14 2H27A2 2 0 0 1 29 4A25 25 0 0 1 4 29A2 2 0 0 1 2 27Z"/><path d="M62 14A12 12 0 0 0 50 2H37A2 2 0 0 0 35 4A25 25 0 0 0 60 29A2 2 0 0 0 62 27Z"/><path d="M2 50A12 12 0 0 0 14 62H27A2 2 0 0 0 29 60A25 25 0 0 0 4 35A2 2 0 0 0 2 37Z"/><path d="M62 50A12 12 0 0 1 50 62H37A2 2 0 0 1 35 60A25 25 0 0 1 60 35A2 2 0 0 1 62 37Z"/></g></svg>
+<p style="margin:0;max-width:24ch;line-height:1.5;color:#14106b">Le répertoire des technologies IA pour les médecins en France.</p></div>
+</div>
+<nav aria-label="Pied de page" class="pn">
+{familles.map((f, i) => (
+<div style="display:flex;flex-direction:column;gap:28px"><div><h3 style={`margin:0 0 8px;font-family:'Red Hat Display',sans-serif;font-weight:700;font-size:16px;line-height:1.35;color:${f.color}`}>{f.label}</h3><ul style="margin:0;padding:0;list-style:none">{f.items.map((s) => (<li><a class="pl" href={s.lien} target={s.fiche ? undefined : '_blank'} rel={s.fiche ? undefined : 'noopener'}>{s.name}</a></li>))}</ul></div>
+{i === 0 && <Fragment><div><h3 style="margin:0 0 8px;font-family:'Red Hat Display',sans-serif;font-weight:700;font-size:16px;line-height:1.35;color:#14106b">Le guide</h3><ul style="margin:0;padding:0;list-style:none"><li><a class="pl" href="/#choisir">Bien choisir</a></li><li><a class="pl" href="/#reperes">Textes officiels</a></li><li><a class="pl" href="/#faq">FAQ</a></li></ul></div></Fragment>}</div>
+))}
+</nav></div>
+<div style="padding:16px 4px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 32px;font-size:15px;color:#4b4a86"><p style="margin:0;padding:10px 0">© {annee} ia-medecin.com. Tous droits réservés.</p></div>
+
+</div>
+</footer>

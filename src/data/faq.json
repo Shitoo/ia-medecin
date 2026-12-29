@@ -1,0 +1,106 @@
+[
+  {
+    "titre": "Choisir un outil",
+    "questions": [
+      {
+        "question": "Quelle IA pour les médecins ?",
+        "reponse": [
+          "Il n’y a pas une seule IA pour les médecins : le bon outil dépend de la tâche à alléger. Les solutions de ce site couvrent quatre usages.",
+          "<ul style=\"margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px\"><li><b>Consulter :</b> transcrire la consultation et préparer le compte rendu, avec <a href=\"/solutions/nabla/\">Nabla</a> ou <a href=\"/solutions/heidi-health/\">Heidi Health</a>.</li><li><b>Interpréter :</b> repérer des anomalies en radiologie ou en anatomopathologie, avec <a href=\"/solutions/gleamer/\">Gleamer</a> ou <a href=\"/solutions/tribun-health/\">Tribun Health</a>.</li><li><b>Prescrire et s’informer :</b> vérifier une prescription ou chercher une référence, avec <a href=\"/solutions/posos/\">Posos</a> ou <a href=\"/solutions/medgpt/\">MedGPT</a>.</li><li><b>Suivre et organiser :</b> surveiller des patients à distance ou gérer le cabinet, avec <a href=\"/solutions/implicity/\">Implicity</a> ou <a href=\"/solutions/doctolib/\">Doctolib</a>.</li></ul>"
+        ],
+        "sources": null
+      },
+      {
+        "question": "Quel assistant médical IA choisir ?",
+        "reponse": [
+          "Commencez par la tâche, car « assistant médical IA » désigne deux outils différents.",
+          "<ul style=\"margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px\"><li><b>L’assistant de consultation</b> écoute l’échange et rédige un compte rendu à relire : <a href=\"/solutions/nabla/\">Nabla</a>, <a href=\"/solutions/tandem-health/\">Tandem Health</a>, <a href=\"/solutions/heidi-health/\">Heidi Health</a>, <a href=\"/solutions/loquii/\">Loquii</a> ou <a href=\"/solutions/doctolib/\">Doctolib</a>.</li><li><b>L’assistant de recherche</b> répond à une question clinique : <a href=\"/solutions/medgpt/\">MedGPT</a>, <a href=\"/solutions/vera-health/\">Vera Health</a> ou <a href=\"/solutions/notaview/\">Notaview</a>.</li></ul>",
+          "Avant de vous décider, testez l’outil sur vos propres situations. Vérifiez aussi l’hébergement des données, le lien avec votre logiciel et le temps de relecture."
+        ],
+        "sources": null
+      },
+      {
+        "question": "Quelle IA pour un cabinet médical ?",
+        "reponse": [
+          "Pour un cabinet, le compte rendu de consultation est souvent le point de départ le plus simple : le gain se juge vite et vous relisez chaque document.",
+          "Vous pouvez ensuite regarder l’aide à la prescription, avec <a href=\"/solutions/posos/\">Posos</a> ou <a href=\"/solutions/synapse-medicine/\">Synapse Medicine</a>, puis l’information sur le médicament, avec <a href=\"/solutions/pulselife/\">PulseLife</a>. Ajoutez un outil à la fois, et demandez à l’éditeur s’il fonctionne avec votre logiciel de cabinet."
+        ],
+        "sources": null
+      },
+      {
+        "question": "Une IA peut-elle poser un diagnostic ?",
+        "reponse": [
+          "Elle peut vous aider, mais la décision reste la vôtre. Certains outils repèrent par exemple une fracture ou une anomalie sur une image. Vous confrontez ensuite leur résultat à votre examen et au contexte du patient.",
+          "Le guide HAS-CNIL met en garde contre la surconfiance, c’est-à-dire suivre l’outil sans le vérifier. Il conseille d’exercer son propre jugement avant de consulter le résultat."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=52\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, fiche 7</a>"
+      }
+    ]
+  },
+  {
+    "titre": "Données et patients",
+    "questions": [
+      {
+        "question": "Puis-je utiliser ChatGPT avec des données de patients ?",
+        "reponse": [
+          "Évitez de saisir des données de patients dans un outil grand public. Si un prestataire héberge des données de santé recueillies pendant les soins, il doit être certifié HDS.",
+          "Retirer le nom ne suffit pas toujours : un âge, une date et une maladie rare peuvent permettre de reconnaître quelqu’un. Pour une question générale, sans patient, gardez les réflexes de la HAS : apprendre, vérifier, estimer, communiquer."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=22\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, fiche 2</a> ; <a href=\"https://www.has-sante.fr/jcms/p_3703115/fr/premieres-clefs-d-usage-de-l-ia-generative-en-sante\" target=\"_blank\" rel=\"noopener\">HAS, Premières clefs d’usage de l’IA générative</a>"
+      },
+      {
+        "question": "Dois-je informer mes patients, ou demander leur accord ?",
+        "reponse": [
+          "Informez-les toujours. Pour les soins courants, un consentement propre à l’IA n’est généralement pas nécessaire, selon la HAS et la CNIL.",
+          "L’enregistrement de la voix est un cas à part : prévenez le patient, recueillez son accord et gardez-en une trace. Un écrit n’est pas toujours obligatoire. L’enregistrement brut doit être supprimé dès que vous avez validé la transcription."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=44\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, fiches 4 et 5</a>"
+      },
+      {
+        "question": "Qu’est-ce que l’hébergement HDS ?",
+        "reponse": [
+          "HDS signifie « hébergeur de données de santé ». C’est une certification obligatoire pour le prestataire qui héberge, pour votre compte, des données de santé recueillies pendant les soins.",
+          "Demandez à l’éditeur le nom de son hébergeur et son certificat, puis vérifiez-le dans la liste officielle. « Hébergé en France » ou « conforme au RGPD » ne veut pas dire « certifié HDS »."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=22\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, fiche 2</a> ; <a href=\"https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies\" target=\"_blank\" rel=\"noopener\">Agence du Numérique en Santé, hébergeurs certifiés</a>"
+      }
+    ]
+  },
+  {
+    "titre": "Règles et responsabilité",
+    "questions": [
+      {
+        "question": "Une IA médicale doit-elle avoir un marquage CE ?",
+        "reponse": [
+          "Oui, si elle a une finalité médicale, comme aider au diagnostic ou au traitement. C’est alors un dispositif médical, et le marquage CE est nécessaire avant son usage en soins, sauf exceptions très encadrées pour les outils conçus par un établissement.",
+          "Un logiciel qui se limite à stocker ou à transmettre des données n’est pas un dispositif médical. Pour un outil de compte rendu, tout dépend de ses fonctions : demandez à l’éditeur le statut et la classe de chaque module."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=10\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, introduction</a> ; <a href=\"https://ansm.sante.fr/documents/reference/reglementation-relative-aux-dispositifs-medicaux-dm-et-aux-dispositifs-medicaux-de-diagnostic-in-vitro-dmdiv/logiciels-et-applications-mobiles-en-sante\" target=\"_blank\" rel=\"noopener\">ANSM, logiciels et applications en santé</a>"
+      },
+      {
+        "question": "Qui est responsable si l’IA se trompe ?",
+        "reponse": [
+          "Vous restez responsable de vos actes, même quand une IA vous assiste. Il n’existe pas aujourd’hui de régime de responsabilité propre à l’IA pour les professionnels de santé.",
+          "Cela n’exclut pas la responsabilité du fabricant : une directive européenne de 2024 compte désormais les logiciels parmi les produits dont un défaut peut donner droit à réparation. Le guide HAS-CNIL conseille de vérifier que votre assurance professionnelle couvre bien l’usage de l’IA."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=8\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, introduction et fiche 7</a> ; <a href=\"https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1795969\" target=\"_blank\" rel=\"noopener\">Parlement européen, directive 2024/2853</a>"
+      },
+      {
+        "question": "L’IA va-t-elle remplacer les médecins ?",
+        "reponse": [
+          "Non, pas dans le cadre actuel. L’IA peut prendre en charge une partie du travail, comme la rédaction ou un premier repérage sur une image. Mais le guide HAS-CNIL exige une supervision humaine, et le médecin reste responsable de l’acte.",
+          "La HAS considère l’IA générative comme un possible levier d’amélioration de la qualité, à condition que son usage soit « conscient, supervisé et raisonné »."
+        ],
+        "sources": "<a href=\"https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf#page=52\" target=\"_blank\" rel=\"noopener\">Guide HAS-CNIL, novembre 2026, fiches 7 et 8</a> ; <a href=\"https://www.has-sante.fr/jcms/p_3703115/fr/premieres-clefs-d-usage-de-l-ia-generative-en-sante\" target=\"_blank\" rel=\"noopener\">HAS, Premières clefs d’usage de l’IA générative</a>"
+      },
+      {
+        "question": "Qu’est-ce que ia-medecin.com ?",
+        "reponse": [
+          "ia-medecin.com recense des solutions d’IA destinées aux médecins en France. Le site en présente %TOTAL%, classées par usage, avec une fiche détaillée pour chacune.",
+          "Les informations viennent surtout des sites des éditeurs. Elles vous aident à faire un premier tri : confirmez-les auprès de l’éditeur avant de choisir."
+        ],
+        "sources": null
+      }
+    ]
+  }
+]
