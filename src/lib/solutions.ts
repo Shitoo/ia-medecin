@@ -31,7 +31,7 @@ export const slugifier = (nom: string) =>
 
 /** Logos absents de Prismic. Un logo ajouté dans Prismic passe toujours en premier. */
 const LOGOS_LOCAUX = [
-  'azmed', 'gleamer', 'implicity', 'incepto', 'lifen',
+  'azmed', 'gleamer', 'implicity', 'incepto', 'lifen', 'loquii',
   'mammoscreen', 'milvue', 'semeia', 'vera-health',
 ];
 
